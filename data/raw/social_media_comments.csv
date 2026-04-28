@@ -1,0 +1,1201 @@
+comment_id,date,platform,brand,comment,likes,shares,sentiment
+1,2026-03-02,Instagram,Amazon,The product is available in black color,66,6,Neutral
+2,2026-04-05,Twitter,Zomato,I hate this new update,460,80,Negative
+3,2026-04-18,Twitter,Zomato,I love this product so much,279,18,Positive
+4,2026-03-02,YouTube,Swiggy,Best shopping experience ever,0,89,Positive
+5,2026-02-28,YouTube,Swiggy,Delivery was delayed and support was useless,361,84,Negative
+6,2026-03-20,Instagram,Netflix,The food was cold and late,55,43,Negative
+7,2026-03-30,Instagram,Zomato,I checked the app update,199,35,Neutral
+8,2026-04-12,Twitter,Swiggy,I received my order today,217,17,Neutral
+9,2026-03-27,Twitter,Swiggy,Best shopping experience ever,186,24,Positive
+10,2026-04-26,YouTube,Zomato,I received my order today,350,33,Neutral
+11,2026-04-04,Instagram,Zomato,Payment failed but money was deducted,207,67,Negative
+12,2026-04-07,Instagram,Zomato,I checked the app update,381,66,Neutral
+13,2026-04-18,Twitter,BankApp,The app has a new interface,233,67,Neutral
+14,2026-04-14,Facebook,BankApp,Worst delivery experience ever,384,81,Negative
+15,2026-04-16,YouTube,BankApp,I love this product so much,387,62,Positive
+16,2026-03-25,Facebook,Swiggy,Best shopping experience ever,94,2,Positive
+17,2026-02-27,Facebook,Swiggy,Amazing service and fast delivery,362,52,Positive
+18,2026-03-05,Instagram,Zomato,Amazing service and fast delivery,435,74,Positive
+19,2026-04-02,YouTube,Swiggy,The app is very smooth and easy to use,308,58,Positive
+20,2026-04-07,Facebook,Amazon,Highly satisfied with the service,439,64,Positive
+21,2026-04-16,YouTube,Zomato,I placed an order yesterday,495,46,Neutral
+22,2026-03-05,Instagram,Zomato,I checked the app update,440,45,Neutral
+23,2026-03-04,Instagram,Amazon,The product is available in black color,365,12,Neutral
+24,2026-03-23,Twitter,Swiggy,Very poor customer service,243,13,Negative
+25,2026-04-25,Facebook,Amazon,My subscription renews next week,122,32,Neutral
+26,2026-03-06,Twitter,Zomato,The item is listed on the website,16,5,Neutral
+27,2026-03-01,Facebook,Amazon,Best shopping experience ever,481,55,Positive
+28,2026-03-12,Instagram,Netflix,Very happy with the quality,188,22,Positive
+29,2026-03-13,Twitter,Flipkart,Very bad service and no response,130,16,Negative
+30,2026-03-20,YouTube,Netflix,The food was cold and late,260,87,Negative
+31,2026-04-07,YouTube,Netflix,The item is listed on the website,98,76,Neutral
+32,2026-03-28,Facebook,Flipkart,I love this product so much,79,41,Positive
+33,2026-03-30,Instagram,BankApp,I checked the app update,333,14,Neutral
+34,2026-04-23,Instagram,BankApp,The app has a new interface,93,30,Neutral
+35,2026-04-27,Instagram,Zomato,The app has a new interface,58,13,Neutral
+36,2026-04-06,Instagram,Amazon,The app is very smooth and easy to use,381,10,Positive
+37,2026-03-19,Instagram,Swiggy,The item is listed on the website,263,77,Neutral
+38,2026-04-22,Facebook,Swiggy,Delivery is scheduled for tomorrow,477,71,Neutral
+39,2026-03-04,Facebook,Netflix,The new update is fantastic,220,52,Positive
+40,2026-04-15,YouTube,Zomato,Best shopping experience ever,204,29,Positive
+41,2026-04-10,Instagram,Amazon,Delivery was delayed and support was useless,485,66,Negative
+42,2026-03-29,Instagram,Swiggy,My subscription renews next week,108,76,Neutral
+43,2026-03-09,YouTube,Swiggy,Delivery is scheduled for tomorrow,368,25,Neutral
+44,2026-04-04,YouTube,Amazon,Delivery is scheduled for tomorrow,257,1,Neutral
+45,2026-03-20,Instagram,Swiggy,The new update is fantastic,82,17,Positive
+46,2026-03-10,Instagram,BankApp,Food was fresh and delivered on time,107,27,Positive
+47,2026-03-31,Twitter,Zomato,I placed an order yesterday,122,54,Neutral
+48,2026-03-06,Twitter,Flipkart,Highly satisfied with the service,167,8,Positive
+49,2026-03-02,YouTube,Amazon,Customer care called me today,480,25,Neutral
+50,2026-04-14,Instagram,Swiggy,My subscription renews next week,61,33,Neutral
+51,2026-03-26,YouTube,BankApp,The app is very smooth and easy to use,200,59,Positive
+52,2026-03-10,Twitter,Zomato,Food was fresh and delivered on time,489,17,Positive
+53,2026-03-28,Twitter,BankApp,Terrible experience with this brand,23,74,Negative
+54,2026-03-25,Twitter,Zomato,Delivery is scheduled for tomorrow,416,42,Neutral
+55,2026-04-14,Twitter,Swiggy,My subscription renews next week,8,67,Neutral
+56,2026-04-09,Facebook,Netflix,Very poor customer service,333,10,Negative
+57,2026-03-16,Facebook,Zomato,I received my order today,459,89,Neutral
+58,2026-04-04,YouTube,Zomato,Customer care called me today,361,33,Neutral
+59,2026-04-01,Facebook,Flipkart,Delivery was delayed and support was useless,319,99,Negative
+60,2026-03-09,YouTube,Netflix,My subscription renews next week,334,2,Neutral
+61,2026-03-29,Twitter,Netflix,Best shopping experience ever,94,8,Positive
+62,2026-03-17,Facebook,Amazon,Payment failed but money was deducted,47,97,Negative
+63,2026-03-12,Twitter,Flipkart,The package has been shipped,171,44,Neutral
+64,2026-02-27,YouTube,Amazon,The app has a new interface,477,58,Neutral
+65,2026-04-08,Facebook,Swiggy,The food was cold and late,180,16,Negative
+66,2026-03-03,Instagram,BankApp,I placed an order yesterday,199,24,Neutral
+67,2026-03-09,Twitter,Swiggy,Amazing service and fast delivery,23,47,Positive
+68,2026-04-15,Twitter,Flipkart,Great discounts and quick response,258,77,Positive
+69,2026-03-24,YouTube,Netflix,Food was fresh and delivered on time,86,37,Positive
+70,2026-04-06,Instagram,Amazon,I placed an order yesterday,453,41,Neutral
+71,2026-03-19,Twitter,Flipkart,Very happy with the quality,232,13,Positive
+72,2026-04-18,Facebook,Zomato,Best shopping experience ever,327,68,Positive
+73,2026-03-16,YouTube,Amazon,Customer care called me today,241,33,Neutral
+74,2026-03-10,Facebook,Swiggy,Terrible experience with this brand,231,19,Negative
+75,2026-03-13,Facebook,Zomato,The item is listed on the website,455,48,Neutral
+76,2026-03-14,YouTube,Netflix,I received my order today,290,31,Neutral
+77,2026-04-05,Instagram,Amazon,Delivery is scheduled for tomorrow,152,75,Neutral
+78,2026-03-21,Facebook,Flipkart,Food was fresh and delivered on time,258,49,Positive
+79,2026-03-03,Facebook,BankApp,Delivery was delayed and support was useless,220,93,Negative
+80,2026-02-28,Twitter,Swiggy,Delivery was delayed and support was useless,397,17,Negative
+81,2026-03-20,Instagram,Amazon,The app keeps crashing again and again,333,99,Negative
+82,2026-04-10,YouTube,BankApp,The product is available in black color,55,50,Neutral
+83,2026-04-21,Facebook,Zomato,The app is very smooth and easy to use,418,82,Positive
+84,2026-03-13,Facebook,Netflix,Great discounts and quick response,334,85,Positive
+85,2026-04-01,Instagram,Netflix,The package has been shipped,467,35,Neutral
+86,2026-03-23,Instagram,Swiggy,Amazing service and fast delivery,381,51,Positive
+87,2026-03-04,Facebook,Amazon,Worst delivery experience ever,143,6,Negative
+88,2026-03-08,Instagram,BankApp,Excellent customer support experience,277,32,Positive
+89,2026-04-08,Instagram,Flipkart,Customer care called me today,48,3,Neutral
+90,2026-03-27,Twitter,Zomato,The package has been shipped,126,38,Neutral
+91,2026-03-07,Facebook,Swiggy,The product is available in black color,239,77,Neutral
+92,2026-03-21,Twitter,Amazon,Very poor customer service,42,36,Negative
+93,2026-03-13,Instagram,BankApp,Terrible experience with this brand,150,34,Negative
+94,2026-03-22,Instagram,Amazon,Excellent customer support experience,266,0,Positive
+95,2026-04-15,Facebook,Netflix,I placed an order yesterday,247,91,Neutral
+96,2026-03-26,Instagram,Swiggy,The app is very smooth and easy to use,229,29,Positive
+97,2026-03-27,Facebook,Swiggy,Great discounts and quick response,314,49,Positive
+98,2026-04-21,Facebook,Flipkart,My subscription renews next week,57,92,Neutral
+99,2026-04-08,Facebook,Swiggy,The app has a new interface,78,91,Neutral
+100,2026-04-11,Facebook,Amazon,I love this product so much,406,52,Positive
+101,2026-04-18,Facebook,Netflix,I placed an order yesterday,468,18,Neutral
+102,2026-04-08,YouTube,Flipkart,Best shopping experience ever,84,18,Positive
+103,2026-03-09,Facebook,Netflix,I love this product so much,100,40,Positive
+104,2026-04-10,Facebook,BankApp,I love this product so much,48,86,Positive
+105,2026-03-12,YouTube,Netflix,The food was cold and late,241,98,Negative
+106,2026-04-09,Facebook,BankApp,Terrible experience with this brand,187,60,Negative
+107,2026-04-09,Twitter,Netflix,Highly satisfied with the service,199,33,Positive
+108,2026-04-13,YouTube,Flipkart,My subscription renews next week,335,52,Neutral
+109,2026-04-07,YouTube,Amazon,Excellent customer support experience,224,13,Positive
+110,2026-04-19,Facebook,Zomato,Great discounts and quick response,463,97,Positive
+111,2026-03-10,Twitter,Zomato,Great discounts and quick response,360,5,Positive
+112,2026-03-03,YouTube,Amazon,Terrible experience with this brand,91,97,Negative
+113,2026-03-29,Twitter,Amazon,Very poor customer service,87,60,Negative
+114,2026-03-04,Facebook,Zomato,The product is available in black color,327,66,Neutral
+115,2026-04-24,Facebook,Swiggy,The package has been shipped,7,81,Neutral
+116,2026-03-31,Instagram,Netflix,Very poor customer service,224,49,Negative
+117,2026-03-18,Instagram,Swiggy,I checked the app update,283,43,Neutral
+118,2026-04-20,Instagram,Flipkart,I checked the app update,167,71,Neutral
+119,2026-03-17,Facebook,Zomato,The app is very smooth and easy to use,480,77,Positive
+120,2026-04-23,Twitter,Netflix,The app has a new interface,453,80,Neutral
+121,2026-03-22,Twitter,Flipkart,Highly satisfied with the service,258,87,Positive
+122,2026-03-14,Facebook,Amazon,I placed an order yesterday,76,25,Neutral
+123,2026-03-11,Facebook,Flipkart,The app is very smooth and easy to use,0,66,Positive
+124,2026-03-05,Facebook,Amazon,I received my order today,371,4,Neutral
+125,2026-04-11,YouTube,Swiggy,The app is very smooth and easy to use,244,53,Positive
+126,2026-04-01,Facebook,Amazon,I received my order today,27,63,Neutral
+127,2026-03-03,Twitter,Zomato,Food was fresh and delivered on time,219,55,Positive
+128,2026-02-27,Twitter,Swiggy,The item is listed on the website,316,20,Neutral
+129,2026-03-14,YouTube,Swiggy,Delivery is scheduled for tomorrow,38,44,Neutral
+130,2026-03-25,Instagram,Swiggy,Customer care called me today,229,96,Neutral
+131,2026-03-22,Facebook,Swiggy,Worst delivery experience ever,319,55,Negative
+132,2026-04-20,YouTube,Zomato,Delivery was delayed and support was useless,339,19,Negative
+133,2026-03-16,YouTube,Zomato,Delivery was delayed and support was useless,493,9,Negative
+134,2026-04-25,Twitter,BankApp,Very happy with the quality,389,39,Positive
+135,2026-04-17,Facebook,Netflix,The product is available in black color,62,4,Neutral
+136,2026-03-31,Facebook,Zomato,The new update is fantastic,164,10,Positive
+137,2026-03-26,Twitter,Amazon,Excellent customer support experience,126,49,Positive
+138,2026-03-04,Instagram,Zomato,Payment failed but money was deducted,218,20,Negative
+139,2026-04-23,YouTube,Amazon,Excellent customer support experience,358,70,Positive
+140,2026-04-05,Instagram,BankApp,Worst delivery experience ever,75,12,Negative
+141,2026-03-28,Facebook,Zomato,I checked the app update,316,0,Neutral
+142,2026-04-04,Twitter,Netflix,The food was cold and late,446,15,Negative
+143,2026-04-21,Twitter,Swiggy,Product quality is disappointing,437,18,Negative
+144,2026-04-12,Instagram,Zomato,The item is listed on the website,379,72,Neutral
+145,2026-03-31,Instagram,BankApp,Payment failed but money was deducted,465,34,Negative
+146,2026-03-17,Facebook,Amazon,Payment failed but money was deducted,479,24,Negative
+147,2026-04-06,Facebook,Amazon,Delivery was delayed and support was useless,358,2,Negative
+148,2026-03-30,Facebook,Flipkart,I placed an order yesterday,314,88,Neutral
+149,2026-04-02,Twitter,BankApp,I placed an order yesterday,259,46,Neutral
+150,2026-04-07,Instagram,Zomato,Amazing service and fast delivery,266,46,Positive
+151,2026-04-01,Facebook,Netflix,Product quality is disappointing,54,42,Negative
+152,2026-03-22,Facebook,Zomato,I love this product so much,374,94,Positive
+153,2026-03-19,YouTube,Zomato,The food was cold and late,376,82,Negative
+154,2026-04-16,YouTube,Flipkart,The package has been shipped,78,20,Neutral
+155,2026-04-26,Facebook,Flipkart,Worst delivery experience ever,469,91,Negative
+156,2026-02-27,Instagram,Netflix,Excellent customer support experience,210,10,Positive
+157,2026-03-15,Twitter,Amazon,Customer care called me today,302,55,Neutral
+158,2026-03-23,Instagram,Amazon,The item is listed on the website,189,16,Neutral
+159,2026-04-27,Twitter,Zomato,My subscription renews next week,203,75,Neutral
+160,2026-02-28,Facebook,Flipkart,Payment failed but money was deducted,371,72,Negative
+161,2026-04-04,Twitter,Swiggy,My subscription renews next week,406,69,Neutral
+162,2026-04-26,YouTube,Amazon,Very happy with the quality,91,12,Positive
+163,2026-03-01,YouTube,Swiggy,The new update is fantastic,211,34,Positive
+164,2026-04-18,Twitter,BankApp,Payment failed but money was deducted,337,27,Negative
+165,2026-03-25,YouTube,Zomato,Very poor customer service,230,82,Negative
+166,2026-04-02,Facebook,Flipkart,The app keeps crashing again and again,215,44,Negative
+167,2026-04-22,Instagram,Zomato,The package has been shipped,246,66,Neutral
+168,2026-04-08,YouTube,BankApp,The item is listed on the website,460,81,Neutral
+169,2026-03-14,Facebook,Netflix,Very poor customer service,343,64,Negative
+170,2026-02-27,YouTube,Flipkart,Highly satisfied with the service,343,95,Positive
+171,2026-03-29,Facebook,Flipkart,Great discounts and quick response,472,72,Positive
+172,2026-04-11,Twitter,Swiggy,Best shopping experience ever,455,90,Positive
+173,2026-03-27,Twitter,Zomato,The app is very smooth and easy to use,388,69,Positive
+174,2026-04-08,Instagram,Amazon,Delivery is scheduled for tomorrow,486,16,Neutral
+175,2026-03-06,Instagram,Zomato,The app has a new interface,463,15,Neutral
+176,2026-04-14,Instagram,BankApp,Payment failed but money was deducted,113,37,Negative
+177,2026-03-06,YouTube,Amazon,The new update is fantastic,65,50,Positive
+178,2026-03-23,Twitter,BankApp,The item is listed on the website,308,51,Neutral
+179,2026-04-15,Facebook,Swiggy,The item is listed on the website,299,99,Neutral
+180,2026-03-06,YouTube,Netflix,Amazing service and fast delivery,211,96,Positive
+181,2026-04-25,Facebook,Flipkart,Great discounts and quick response,148,1,Positive
+182,2026-03-11,Instagram,Amazon,I checked the app update,372,84,Neutral
+183,2026-03-20,Facebook,Flipkart,Product quality is disappointing,209,92,Negative
+184,2026-03-28,Facebook,Flipkart,Very happy with the quality,218,93,Positive
+185,2026-03-10,Twitter,Swiggy,I love this product so much,413,69,Positive
+186,2026-03-25,YouTube,Swiggy,Great discounts and quick response,185,23,Positive
+187,2026-03-26,Facebook,Netflix,The app keeps crashing again and again,191,0,Negative
+188,2026-04-10,Facebook,Amazon,Delivery was delayed and support was useless,190,9,Negative
+189,2026-04-21,YouTube,Swiggy,Food was fresh and delivered on time,58,45,Positive
+190,2026-03-14,Twitter,BankApp,Great discounts and quick response,455,46,Positive
+191,2026-03-15,Twitter,Amazon,The food was cold and late,261,88,Negative
+192,2026-03-11,Facebook,Zomato,The new update is fantastic,438,36,Positive
+193,2026-03-02,Instagram,Netflix,Great discounts and quick response,261,11,Positive
+194,2026-03-11,YouTube,Swiggy,I placed an order yesterday,469,78,Neutral
+195,2026-03-08,Twitter,Netflix,The food was cold and late,436,82,Negative
+196,2026-03-23,Twitter,BankApp,Customer care called me today,358,47,Neutral
+197,2026-03-30,Twitter,Amazon,Payment failed but money was deducted,287,42,Negative
+198,2026-04-26,YouTube,Swiggy,Very poor customer service,34,82,Negative
+199,2026-04-25,Instagram,Zomato,Terrible experience with this brand,322,68,Negative
+200,2026-04-27,Instagram,Netflix,Very bad service and no response,313,59,Negative
+201,2026-03-04,Instagram,Flipkart,Highly satisfied with the service,309,9,Positive
+202,2026-03-19,Facebook,Amazon,I placed an order yesterday,479,3,Neutral
+203,2026-03-23,Twitter,Zomato,The food was cold and late,105,12,Negative
+204,2026-04-21,Twitter,Zomato,Worst delivery experience ever,446,22,Negative
+205,2026-03-28,Twitter,Zomato,The app keeps crashing again and again,100,15,Negative
+206,2026-04-08,Instagram,Amazon,I placed an order yesterday,31,20,Neutral
+207,2026-03-12,Facebook,Flipkart,Customer care called me today,27,23,Neutral
+208,2026-04-25,YouTube,Amazon,The app is very smooth and easy to use,95,93,Positive
+209,2026-04-26,Twitter,Zomato,Excellent customer support experience,418,16,Positive
+210,2026-03-21,YouTube,Flipkart,The app is very smooth and easy to use,186,74,Positive
+211,2026-04-16,Facebook,Netflix,Best shopping experience ever,340,3,Positive
+212,2026-04-05,Twitter,Zomato,Very poor customer service,255,91,Negative
+213,2026-04-10,Facebook,Amazon,Very happy with the quality,364,90,Positive
+214,2026-04-26,YouTube,Swiggy,I hate this new update,55,46,Negative
+215,2026-03-23,Facebook,BankApp,Product quality is disappointing,370,32,Negative
+216,2026-03-09,Instagram,Flipkart,Excellent customer support experience,499,98,Positive
+217,2026-04-04,Facebook,Netflix,I hate this new update,237,84,Negative
+218,2026-03-18,Twitter,Flipkart,Product quality is disappointing,415,3,Negative
+219,2026-03-24,Facebook,Zomato,I hate this new update,125,87,Negative
+220,2026-03-25,Facebook,Flipkart,Delivery is scheduled for tomorrow,340,36,Neutral
+221,2026-03-07,Instagram,Flipkart,I received my order today,215,60,Neutral
+222,2026-03-05,Facebook,Zomato,Terrible experience with this brand,22,52,Negative
+223,2026-03-14,YouTube,Amazon,Terrible experience with this brand,307,32,Negative
+224,2026-04-03,Instagram,BankApp,I placed an order yesterday,202,37,Neutral
+225,2026-04-08,Instagram,Swiggy,The app keeps crashing again and again,3,24,Negative
+226,2026-03-04,Instagram,Flipkart,I love this product so much,323,5,Positive
+227,2026-04-12,Instagram,Amazon,The item is listed on the website,175,89,Neutral
+228,2026-04-08,Twitter,Flipkart,Excellent customer support experience,294,28,Positive
+229,2026-04-08,Facebook,BankApp,I placed an order yesterday,285,56,Neutral
+230,2026-04-26,Facebook,Flipkart,Amazing service and fast delivery,350,45,Positive
+231,2026-03-16,Facebook,Amazon,I hate this new update,239,95,Negative
+232,2026-03-02,Facebook,Netflix,I placed an order yesterday,462,76,Neutral
+233,2026-03-25,Twitter,Amazon,The food was cold and late,96,25,Negative
+234,2026-03-10,YouTube,Amazon,The food was cold and late,451,38,Negative
+235,2026-04-10,YouTube,Zomato,I love this product so much,98,33,Positive
+236,2026-03-10,YouTube,Netflix,Best shopping experience ever,413,31,Positive
+237,2026-04-05,YouTube,Swiggy,Very poor customer service,8,57,Negative
+238,2026-03-23,YouTube,Zomato,The app keeps crashing again and again,40,18,Negative
+239,2026-03-10,Instagram,Zomato,The product is available in black color,118,57,Neutral
+240,2026-03-01,Twitter,Netflix,The app keeps crashing again and again,219,46,Negative
+241,2026-04-28,Twitter,Amazon,I love this product so much,44,13,Positive
+242,2026-03-11,YouTube,Zomato,I received my order today,6,46,Neutral
+243,2026-04-13,YouTube,Flipkart,Delivery is scheduled for tomorrow,3,80,Neutral
+244,2026-03-11,Instagram,BankApp,I hate this new update,446,67,Negative
+245,2026-02-28,Twitter,Amazon,I love this product so much,15,2,Positive
+246,2026-03-07,YouTube,BankApp,Great discounts and quick response,367,15,Positive
+247,2026-03-17,YouTube,Flipkart,Delivery is scheduled for tomorrow,297,97,Neutral
+248,2026-03-16,Twitter,Amazon,Food was fresh and delivered on time,425,1,Positive
+249,2026-04-19,YouTube,Zomato,The new update is fantastic,119,13,Positive
+250,2026-04-15,Instagram,BankApp,I placed an order yesterday,395,70,Neutral
+251,2026-03-15,YouTube,Flipkart,The new update is fantastic,308,8,Positive
+252,2026-04-28,Twitter,Amazon,Food was fresh and delivered on time,342,50,Positive
+253,2026-03-19,Twitter,Netflix,Delivery is scheduled for tomorrow,16,9,Neutral
+254,2026-03-03,Instagram,Zomato,Terrible experience with this brand,110,65,Negative
+255,2026-03-22,Instagram,Amazon,The item is listed on the website,56,8,Neutral
+256,2026-03-01,Twitter,Swiggy,The app has a new interface,27,13,Neutral
+257,2026-03-01,Facebook,Flipkart,Excellent customer support experience,363,9,Positive
+258,2026-03-30,YouTube,BankApp,The app has a new interface,166,91,Neutral
+259,2026-04-10,Facebook,Flipkart,Very bad service and no response,186,58,Negative
+260,2026-04-16,YouTube,BankApp,Food was fresh and delivered on time,488,52,Positive
+261,2026-03-06,Twitter,Amazon,The app keeps crashing again and again,17,31,Negative
+262,2026-04-09,YouTube,Flipkart,Food was fresh and delivered on time,389,10,Positive
+263,2026-04-01,Twitter,Amazon,My subscription renews next week,73,22,Neutral
+264,2026-04-20,YouTube,Netflix,I received my order today,486,40,Neutral
+265,2026-04-19,Instagram,Flipkart,Worst delivery experience ever,437,55,Negative
+266,2026-04-28,Twitter,Flipkart,The item is listed on the website,440,93,Neutral
+267,2026-03-09,Instagram,Zomato,The app keeps crashing again and again,478,68,Negative
+268,2026-03-13,Twitter,Flipkart,The package has been shipped,138,100,Neutral
+269,2026-03-26,Instagram,Netflix,I received my order today,431,3,Neutral
+270,2026-03-03,Facebook,Swiggy,The food was cold and late,264,82,Negative
+271,2026-03-15,Facebook,Swiggy,Amazing service and fast delivery,425,20,Positive
+272,2026-02-28,Twitter,BankApp,Customer care called me today,366,67,Neutral
+273,2026-04-05,Facebook,Flipkart,I hate this new update,338,50,Negative
+274,2026-04-11,YouTube,Flipkart,The app has a new interface,353,22,Neutral
+275,2026-03-05,Facebook,Amazon,I hate this new update,9,47,Negative
+276,2026-04-14,Twitter,Zomato,I received my order today,326,2,Neutral
+277,2026-04-26,Facebook,Netflix,The app has a new interface,422,43,Neutral
+278,2026-03-26,Facebook,Netflix,Customer care called me today,208,17,Neutral
+279,2026-04-08,Instagram,BankApp,Amazing service and fast delivery,65,86,Positive
+280,2026-03-19,Twitter,Netflix,Payment failed but money was deducted,75,36,Negative
+281,2026-04-25,YouTube,Zomato,I hate this new update,488,20,Negative
+282,2026-04-03,Facebook,Flipkart,The food was cold and late,202,51,Negative
+283,2026-03-31,YouTube,Flipkart,Terrible experience with this brand,436,23,Negative
+284,2026-04-07,Facebook,BankApp,Customer care called me today,248,18,Neutral
+285,2026-03-11,Facebook,Zomato,I love this product so much,456,9,Positive
+286,2026-03-04,Instagram,Flipkart,The food was cold and late,332,73,Negative
+287,2026-03-08,YouTube,Swiggy,The food was cold and late,71,49,Negative
+288,2026-03-03,Facebook,Zomato,I checked the app update,2,94,Neutral
+289,2026-04-25,Facebook,Zomato,The product is available in black color,316,47,Neutral
+290,2026-02-27,Twitter,BankApp,Very poor customer service,278,37,Negative
+291,2026-03-05,Twitter,Swiggy,I received my order today,462,76,Neutral
+292,2026-03-21,Instagram,Zomato,I checked the app update,65,78,Neutral
+293,2026-03-07,Facebook,BankApp,Payment failed but money was deducted,37,14,Negative
+294,2026-03-07,Twitter,Zomato,Highly satisfied with the service,58,46,Positive
+295,2026-04-11,Instagram,Amazon,The package has been shipped,409,67,Neutral
+296,2026-03-08,Twitter,Amazon,The app keeps crashing again and again,191,66,Negative
+297,2026-03-31,Facebook,Flipkart,The app is very smooth and easy to use,323,59,Positive
+298,2026-03-17,YouTube,Amazon,Food was fresh and delivered on time,171,76,Positive
+299,2026-03-09,Facebook,Zomato,The item is listed on the website,485,15,Neutral
+300,2026-02-27,Twitter,Zomato,I placed an order yesterday,203,45,Neutral
+301,2026-03-01,YouTube,Netflix,The app keeps crashing again and again,195,84,Negative
+302,2026-03-06,Facebook,Swiggy,Terrible experience with this brand,219,22,Negative
+303,2026-02-28,YouTube,Amazon,Food was fresh and delivered on time,161,64,Positive
+304,2026-04-02,Twitter,Swiggy,Delivery was delayed and support was useless,155,57,Negative
+305,2026-03-19,Instagram,Swiggy,The food was cold and late,104,3,Negative
+306,2026-04-15,YouTube,Netflix,My subscription renews next week,253,68,Neutral
+307,2026-03-03,YouTube,Zomato,Great discounts and quick response,106,86,Positive
+308,2026-04-18,YouTube,Swiggy,Delivery was delayed and support was useless,79,53,Negative
+309,2026-03-01,Twitter,Swiggy,Worst delivery experience ever,68,94,Negative
+310,2026-04-25,YouTube,Amazon,Very happy with the quality,491,86,Positive
+311,2026-04-06,Instagram,Netflix,I placed an order yesterday,477,58,Neutral
+312,2026-03-07,Instagram,Netflix,Very happy with the quality,470,42,Positive
+313,2026-04-26,Twitter,Amazon,Very happy with the quality,161,9,Positive
+314,2026-03-14,YouTube,Amazon,Best shopping experience ever,479,75,Positive
+315,2026-04-19,Instagram,Netflix,Amazing service and fast delivery,216,47,Positive
+316,2026-03-01,Twitter,Netflix,Delivery is scheduled for tomorrow,466,35,Neutral
+317,2026-03-14,Facebook,Amazon,Very happy with the quality,53,60,Positive
+318,2026-04-17,Instagram,Netflix,I hate this new update,141,59,Negative
+319,2026-02-27,Instagram,Zomato,I love this product so much,13,2,Positive
+320,2026-03-22,YouTube,Amazon,Best shopping experience ever,339,84,Positive
+321,2026-03-17,Instagram,Zomato,Highly satisfied with the service,493,96,Positive
+322,2026-03-30,YouTube,Flipkart,Best shopping experience ever,482,63,Positive
+323,2026-04-26,Instagram,Swiggy,The food was cold and late,73,20,Negative
+324,2026-03-30,Instagram,BankApp,The package has been shipped,14,60,Neutral
+325,2026-04-06,YouTube,Amazon,Delivery was delayed and support was useless,472,65,Negative
+326,2026-03-04,Facebook,Netflix,Worst delivery experience ever,482,98,Negative
+327,2026-03-09,Twitter,Zomato,The item is listed on the website,349,27,Neutral
+328,2026-03-28,Facebook,Zomato,Very bad service and no response,346,22,Negative
+329,2026-03-09,YouTube,Amazon,Food was fresh and delivered on time,114,12,Positive
+330,2026-03-26,YouTube,Swiggy,Highly satisfied with the service,142,29,Positive
+331,2026-03-09,Twitter,Flipkart,My subscription renews next week,436,17,Neutral
+332,2026-04-04,Twitter,Swiggy,The new update is fantastic,323,76,Positive
+333,2026-03-10,Facebook,Zomato,The app keeps crashing again and again,43,65,Negative
+334,2026-03-10,Instagram,Netflix,My subscription renews next week,405,71,Neutral
+335,2026-03-24,Instagram,Swiggy,Customer care called me today,64,97,Neutral
+336,2026-04-02,YouTube,BankApp,The app has a new interface,324,93,Neutral
+337,2026-04-04,Facebook,Netflix,I placed an order yesterday,261,9,Neutral
+338,2026-04-15,YouTube,Flipkart,Great discounts and quick response,81,85,Positive
+339,2026-03-17,Twitter,Zomato,Very poor customer service,379,95,Negative
+340,2026-04-27,Twitter,Zomato,Amazing service and fast delivery,428,84,Positive
+341,2026-04-06,Twitter,Amazon,Worst delivery experience ever,255,43,Negative
+342,2026-03-28,Twitter,Flipkart,I love this product so much,241,38,Positive
+343,2026-04-13,Instagram,Swiggy,Best shopping experience ever,28,21,Positive
+344,2026-02-28,Instagram,Amazon,The new update is fantastic,256,65,Positive
+345,2026-04-12,Twitter,Amazon,Payment failed but money was deducted,227,59,Negative
+346,2026-03-04,Twitter,Amazon,Very happy with the quality,31,55,Positive
+347,2026-03-20,Instagram,Zomato,Terrible experience with this brand,187,47,Negative
+348,2026-04-02,Instagram,Zomato,My subscription renews next week,74,22,Neutral
+349,2026-04-13,Twitter,Flipkart,Food was fresh and delivered on time,465,37,Positive
+350,2026-04-07,Twitter,Swiggy,I hate this new update,153,96,Negative
+351,2026-03-17,YouTube,Zomato,My subscription renews next week,414,0,Neutral
+352,2026-04-13,YouTube,BankApp,I received my order today,311,93,Neutral
+353,2026-02-27,Twitter,Netflix,The package has been shipped,259,29,Neutral
+354,2026-03-10,Facebook,Flipkart,I love this product so much,218,45,Positive
+355,2026-02-27,Instagram,Amazon,Very poor customer service,298,11,Negative
+356,2026-03-25,Instagram,Zomato,My subscription renews next week,18,0,Neutral
+357,2026-04-25,Facebook,Flipkart,The food was cold and late,73,26,Negative
+358,2026-03-27,Facebook,Flipkart,The item is listed on the website,433,24,Neutral
+359,2026-04-20,Twitter,BankApp,The app keeps crashing again and again,173,50,Negative
+360,2026-04-13,Instagram,BankApp,Delivery was delayed and support was useless,364,40,Negative
+361,2026-04-19,Facebook,Zomato,Delivery is scheduled for tomorrow,451,23,Neutral
+362,2026-04-21,Facebook,Amazon,Worst delivery experience ever,17,23,Negative
+363,2026-03-21,Twitter,Flipkart,The app has a new interface,49,65,Neutral
+364,2026-03-07,Twitter,Netflix,Very happy with the quality,116,28,Positive
+365,2026-02-28,Instagram,Flipkart,My subscription renews next week,445,32,Neutral
+366,2026-02-28,Instagram,Swiggy,Worst delivery experience ever,308,98,Negative
+367,2026-03-15,YouTube,Netflix,Food was fresh and delivered on time,346,81,Positive
+368,2026-03-12,Twitter,BankApp,Payment failed but money was deducted,428,70,Negative
+369,2026-04-20,Twitter,Flipkart,Worst delivery experience ever,97,59,Negative
+370,2026-03-31,YouTube,Zomato,Amazing service and fast delivery,32,4,Positive
+371,2026-04-11,Facebook,Amazon,The new update is fantastic,333,100,Positive
+372,2026-04-15,Twitter,Swiggy,Terrible experience with this brand,383,82,Negative
+373,2026-03-14,YouTube,Flipkart,Great discounts and quick response,187,49,Positive
+374,2026-03-14,Instagram,BankApp,Very happy with the quality,46,67,Positive
+375,2026-03-04,Instagram,BankApp,I received my order today,378,29,Neutral
+376,2026-03-10,YouTube,Amazon,Product quality is disappointing,427,31,Negative
+377,2026-03-07,YouTube,Flipkart,Excellent customer support experience,11,59,Positive
+378,2026-04-07,Facebook,Flipkart,Payment failed but money was deducted,382,19,Negative
+379,2026-03-16,Instagram,Flipkart,Worst delivery experience ever,50,24,Negative
+380,2026-04-05,Facebook,Swiggy,Very happy with the quality,407,66,Positive
+381,2026-03-29,Twitter,BankApp,Food was fresh and delivered on time,135,15,Positive
+382,2026-03-27,Twitter,BankApp,The app has a new interface,235,18,Neutral
+383,2026-03-21,Twitter,Flipkart,Amazing service and fast delivery,346,26,Positive
+384,2026-04-20,YouTube,Amazon,The food was cold and late,7,69,Negative
+385,2026-03-01,Instagram,Swiggy,I received my order today,35,97,Neutral
+386,2026-03-04,Twitter,Amazon,Payment failed but money was deducted,173,81,Negative
+387,2026-03-01,Instagram,BankApp,Excellent customer support experience,330,18,Positive
+388,2026-04-08,Instagram,Flipkart,Very bad service and no response,367,16,Negative
+389,2026-04-23,Twitter,Amazon,Very bad service and no response,400,5,Negative
+390,2026-03-20,Facebook,Swiggy,Customer care called me today,173,37,Neutral
+391,2026-04-23,Twitter,Amazon,Product quality is disappointing,56,10,Negative
+392,2026-03-30,Twitter,Swiggy,I love this product so much,446,27,Positive
+393,2026-04-17,Twitter,Amazon,Terrible experience with this brand,476,96,Negative
+394,2026-03-02,YouTube,Netflix,Amazing service and fast delivery,384,81,Positive
+395,2026-04-01,Facebook,Flipkart,Terrible experience with this brand,49,37,Negative
+396,2026-04-22,Facebook,Flipkart,Customer care called me today,370,59,Neutral
+397,2026-03-21,YouTube,Swiggy,Terrible experience with this brand,144,87,Negative
+398,2026-04-28,YouTube,Flipkart,Very bad service and no response,205,51,Negative
+399,2026-04-22,Facebook,Zomato,Payment failed but money was deducted,32,52,Negative
+400,2026-04-09,Twitter,Amazon,The food was cold and late,313,73,Negative
+401,2026-04-21,Instagram,Swiggy,The app has a new interface,366,42,Neutral
+402,2026-03-08,YouTube,Zomato,I checked the app update,257,56,Neutral
+403,2026-03-13,Facebook,Zomato,My subscription renews next week,186,80,Neutral
+404,2026-04-11,Twitter,Amazon,Customer care called me today,184,43,Neutral
+405,2026-03-17,Twitter,Amazon,Worst delivery experience ever,7,81,Negative
+406,2026-03-09,Instagram,Netflix,I love this product so much,474,49,Positive
+407,2026-03-25,Twitter,Amazon,The app keeps crashing again and again,184,2,Negative
+408,2026-03-28,YouTube,Zomato,Very poor customer service,316,53,Negative
+409,2026-04-20,Facebook,Netflix,I placed an order yesterday,183,9,Neutral
+410,2026-04-18,YouTube,Amazon,Very bad service and no response,496,0,Negative
+411,2026-04-11,Twitter,Amazon,My subscription renews next week,462,33,Neutral
+412,2026-03-18,Facebook,Zomato,Amazing service and fast delivery,207,43,Positive
+413,2026-03-19,YouTube,Zomato,The item is listed on the website,230,99,Neutral
+414,2026-03-09,Twitter,BankApp,The package has been shipped,99,82,Neutral
+415,2026-04-01,Facebook,Swiggy,I placed an order yesterday,44,88,Neutral
+416,2026-03-07,Facebook,Netflix,The new update is fantastic,308,4,Positive
+417,2026-03-25,Facebook,Netflix,The package has been shipped,291,80,Neutral
+418,2026-03-03,Instagram,Zomato,Very bad service and no response,448,16,Negative
+419,2026-04-24,Instagram,BankApp,I love this product so much,403,99,Positive
+420,2026-03-05,YouTube,Flipkart,The package has been shipped,465,44,Neutral
+421,2026-03-27,Instagram,Netflix,I checked the app update,150,28,Neutral
+422,2026-04-06,Instagram,BankApp,Food was fresh and delivered on time,255,7,Positive
+423,2026-03-18,Facebook,Netflix,Amazing service and fast delivery,92,78,Positive
+424,2026-04-04,Facebook,Netflix,Highly satisfied with the service,481,73,Positive
+425,2026-04-19,Facebook,Amazon,The item is listed on the website,352,40,Neutral
+426,2026-04-16,Instagram,Swiggy,The package has been shipped,58,71,Neutral
+427,2026-04-16,Instagram,Zomato,The app keeps crashing again and again,475,83,Negative
+428,2026-03-28,YouTube,Flipkart,Very happy with the quality,284,100,Positive
+429,2026-04-04,Instagram,Netflix,I placed an order yesterday,97,19,Neutral
+430,2026-04-27,Facebook,BankApp,Food was fresh and delivered on time,352,27,Positive
+431,2026-04-02,YouTube,Netflix,The app is very smooth and easy to use,482,2,Positive
+432,2026-03-24,Facebook,Zomato,The app has a new interface,207,52,Neutral
+433,2026-04-13,YouTube,Flipkart,The app has a new interface,492,4,Neutral
+434,2026-04-14,Facebook,Amazon,The app has a new interface,483,4,Neutral
+435,2026-03-10,Instagram,BankApp,Customer care called me today,210,93,Neutral
+436,2026-03-17,Instagram,Amazon,The app has a new interface,229,42,Neutral
+437,2026-03-05,Twitter,Netflix,Very happy with the quality,247,71,Positive
+438,2026-03-03,Instagram,Flipkart,The new update is fantastic,197,99,Positive
+439,2026-04-13,YouTube,Swiggy,Great discounts and quick response,452,73,Positive
+440,2026-03-03,Facebook,Amazon,Great discounts and quick response,439,96,Positive
+441,2026-04-20,Facebook,BankApp,Customer care called me today,320,0,Neutral
+442,2026-03-10,Instagram,Flipkart,The new update is fantastic,291,17,Positive
+443,2026-04-12,Facebook,Netflix,My subscription renews next week,1,37,Neutral
+444,2026-04-11,Instagram,Amazon,Very bad service and no response,27,43,Negative
+445,2026-03-22,Instagram,Netflix,I love this product so much,100,18,Positive
+446,2026-03-03,Facebook,BankApp,The product is available in black color,99,0,Neutral
+447,2026-04-13,Facebook,Swiggy,My subscription renews next week,305,4,Neutral
+448,2026-03-31,Twitter,Swiggy,Very poor customer service,302,31,Negative
+449,2026-03-12,YouTube,Netflix,The app is very smooth and easy to use,316,81,Positive
+450,2026-04-07,YouTube,BankApp,Great discounts and quick response,86,49,Positive
+451,2026-03-24,YouTube,Flipkart,The new update is fantastic,395,53,Positive
+452,2026-03-06,Facebook,Netflix,Product quality is disappointing,371,72,Negative
+453,2026-03-30,Instagram,Netflix,Delivery is scheduled for tomorrow,367,87,Neutral
+454,2026-04-21,Twitter,Amazon,Highly satisfied with the service,12,65,Positive
+455,2026-03-23,YouTube,Flipkart,I received my order today,150,17,Neutral
+456,2026-03-01,YouTube,Netflix,I hate this new update,444,64,Negative
+457,2026-03-31,YouTube,Zomato,My subscription renews next week,266,63,Neutral
+458,2026-03-01,Facebook,BankApp,Best shopping experience ever,268,78,Positive
+459,2026-03-03,Twitter,Amazon,The item is listed on the website,48,23,Neutral
+460,2026-03-23,Facebook,Flipkart,Very poor customer service,423,82,Negative
+461,2026-04-16,Twitter,Zomato,The new update is fantastic,393,92,Positive
+462,2026-04-11,YouTube,Swiggy,The app keeps crashing again and again,436,14,Negative
+463,2026-04-08,YouTube,Zomato,My subscription renews next week,119,69,Neutral
+464,2026-03-10,YouTube,Zomato,Delivery is scheduled for tomorrow,270,24,Neutral
+465,2026-03-26,Facebook,Flipkart,My subscription renews next week,279,51,Neutral
+466,2026-03-11,Facebook,Amazon,The package has been shipped,59,76,Neutral
+467,2026-03-14,Instagram,Swiggy,Product quality is disappointing,190,20,Negative
+468,2026-03-31,Twitter,Zomato,Very bad service and no response,480,64,Negative
+469,2026-04-16,Instagram,Zomato,Highly satisfied with the service,296,28,Positive
+470,2026-04-18,Twitter,BankApp,Terrible experience with this brand,453,53,Negative
+471,2026-03-02,Facebook,Flipkart,The item is listed on the website,385,98,Neutral
+472,2026-04-01,Instagram,Flipkart,Excellent customer support experience,89,79,Positive
+473,2026-02-28,YouTube,Zomato,Product quality is disappointing,4,15,Negative
+474,2026-04-26,Facebook,Netflix,The app has a new interface,164,63,Neutral
+475,2026-03-21,Twitter,BankApp,I placed an order yesterday,287,89,Neutral
+476,2026-03-25,Instagram,Flipkart,Food was fresh and delivered on time,109,68,Positive
+477,2026-03-20,Facebook,Swiggy,Very bad service and no response,308,64,Negative
+478,2026-04-21,Instagram,BankApp,Very poor customer service,263,74,Negative
+479,2026-04-22,Twitter,Flipkart,I hate this new update,110,11,Negative
+480,2026-04-06,Instagram,Swiggy,The new update is fantastic,261,47,Positive
+481,2026-03-02,Instagram,BankApp,Amazing service and fast delivery,467,85,Positive
+482,2026-04-09,YouTube,Netflix,I hate this new update,108,76,Negative
+483,2026-04-18,Instagram,Amazon,Excellent customer support experience,90,38,Positive
+484,2026-02-27,Twitter,Zomato,The app keeps crashing again and again,9,86,Negative
+485,2026-03-22,Instagram,Zomato,The package has been shipped,456,56,Neutral
+486,2026-04-20,Facebook,Netflix,Delivery was delayed and support was useless,224,90,Negative
+487,2026-03-14,Facebook,Amazon,I hate this new update,0,63,Negative
+488,2026-04-24,Instagram,BankApp,Worst delivery experience ever,230,82,Negative
+489,2026-04-27,Instagram,BankApp,Great discounts and quick response,237,40,Positive
+490,2026-04-26,Instagram,Zomato,I checked the app update,437,53,Neutral
+491,2026-03-05,Twitter,Flipkart,The package has been shipped,424,51,Neutral
+492,2026-04-01,YouTube,Zomato,Very bad service and no response,165,12,Negative
+493,2026-03-22,Twitter,Netflix,Delivery is scheduled for tomorrow,206,65,Neutral
+494,2026-04-08,Facebook,Netflix,Worst delivery experience ever,369,80,Negative
+495,2026-03-22,YouTube,Netflix,My subscription renews next week,244,51,Neutral
+496,2026-04-16,Twitter,Amazon,Worst delivery experience ever,281,75,Negative
+497,2026-04-04,Instagram,Flipkart,I love this product so much,162,50,Positive
+498,2026-03-26,YouTube,Swiggy,Product quality is disappointing,213,17,Negative
+499,2026-03-25,Instagram,Amazon,Very bad service and no response,426,24,Negative
+500,2026-03-03,Twitter,Flipkart,Delivery was delayed and support was useless,474,62,Negative
+501,2026-04-08,Twitter,Swiggy,Highly satisfied with the service,309,89,Positive
+502,2026-03-03,Twitter,BankApp,The item is listed on the website,398,56,Neutral
+503,2026-03-24,YouTube,Amazon,My subscription renews next week,179,59,Neutral
+504,2026-04-20,Facebook,BankApp,The food was cold and late,316,39,Negative
+505,2026-02-27,YouTube,Flipkart,Very bad service and no response,190,14,Negative
+506,2026-03-15,Instagram,BankApp,Delivery is scheduled for tomorrow,372,2,Neutral
+507,2026-04-12,Twitter,Flipkart,Food was fresh and delivered on time,319,13,Positive
+508,2026-03-28,Facebook,Swiggy,Best shopping experience ever,159,79,Positive
+509,2026-04-05,Instagram,BankApp,The food was cold and late,280,50,Negative
+510,2026-03-27,Instagram,Netflix,The product is available in black color,235,5,Neutral
+511,2026-03-06,Instagram,Swiggy,Very bad service and no response,284,64,Negative
+512,2026-03-27,Instagram,Flipkart,The package has been shipped,61,0,Neutral
+513,2026-03-17,Twitter,Netflix,My subscription renews next week,426,7,Neutral
+514,2026-03-30,Facebook,Flipkart,The product is available in black color,111,71,Neutral
+515,2026-04-19,Instagram,Swiggy,Delivery is scheduled for tomorrow,254,40,Neutral
+516,2026-04-03,Twitter,Flipkart,The product is available in black color,445,67,Neutral
+517,2026-02-27,Twitter,Netflix,The product is available in black color,199,27,Neutral
+518,2026-03-10,Instagram,BankApp,I placed an order yesterday,493,8,Neutral
+519,2026-03-06,Twitter,Amazon,Great discounts and quick response,51,69,Positive
+520,2026-03-09,Twitter,Swiggy,The item is listed on the website,279,37,Neutral
+521,2026-04-24,Facebook,BankApp,Delivery is scheduled for tomorrow,57,49,Neutral
+522,2026-04-22,YouTube,Zomato,I checked the app update,367,65,Neutral
+523,2026-03-02,Facebook,Swiggy,Customer care called me today,76,39,Neutral
+524,2026-04-13,Facebook,Swiggy,Amazing service and fast delivery,160,56,Positive
+525,2026-04-10,YouTube,Zomato,The package has been shipped,199,98,Neutral
+526,2026-04-22,Facebook,Netflix,I checked the app update,83,94,Neutral
+527,2026-03-02,YouTube,Netflix,Great discounts and quick response,234,32,Positive
+528,2026-04-04,Instagram,Flipkart,Customer care called me today,362,41,Neutral
+529,2026-04-27,Facebook,BankApp,Delivery was delayed and support was useless,462,7,Negative
+530,2026-04-14,Twitter,BankApp,Customer care called me today,8,47,Neutral
+531,2026-04-16,YouTube,Amazon,Very poor customer service,194,13,Negative
+532,2026-04-22,Twitter,Zomato,Highly satisfied with the service,261,3,Positive
+533,2026-04-02,YouTube,Zomato,I placed an order yesterday,52,6,Neutral
+534,2026-03-05,YouTube,Swiggy,I love this product so much,342,28,Positive
+535,2026-04-12,Facebook,Flipkart,I love this product so much,221,52,Positive
+536,2026-04-27,Twitter,Amazon,The food was cold and late,12,83,Negative
+537,2026-03-02,Twitter,Swiggy,I checked the app update,55,38,Neutral
+538,2026-03-15,Twitter,Amazon,The item is listed on the website,324,32,Neutral
+539,2026-03-29,Twitter,Netflix,Excellent customer support experience,98,96,Positive
+540,2026-04-26,Facebook,BankApp,The package has been shipped,355,82,Neutral
+541,2026-03-12,Instagram,Netflix,The app has a new interface,239,19,Neutral
+542,2026-03-24,Instagram,Zomato,Delivery was delayed and support was useless,319,75,Negative
+543,2026-04-18,Instagram,Swiggy,Best shopping experience ever,450,24,Positive
+544,2026-03-14,Facebook,Amazon,My subscription renews next week,140,32,Neutral
+545,2026-03-26,Facebook,Amazon,The item is listed on the website,324,100,Neutral
+546,2026-03-18,Twitter,Zomato,Payment failed but money was deducted,374,90,Negative
+547,2026-03-29,YouTube,Zomato,The package has been shipped,96,60,Neutral
+548,2026-04-02,Instagram,Swiggy,I hate this new update,9,56,Negative
+549,2026-04-28,Instagram,Swiggy,Terrible experience with this brand,477,95,Negative
+550,2026-03-26,YouTube,Netflix,Payment failed but money was deducted,245,72,Negative
+551,2026-03-24,Instagram,BankApp,The app is very smooth and easy to use,204,97,Positive
+552,2026-04-26,Facebook,Swiggy,The package has been shipped,245,41,Neutral
+553,2026-03-16,Facebook,Flipkart,Very happy with the quality,317,50,Positive
+554,2026-04-19,Instagram,Flipkart,The food was cold and late,340,85,Negative
+555,2026-04-20,Twitter,BankApp,My subscription renews next week,38,42,Neutral
+556,2026-03-07,Facebook,Zomato,Terrible experience with this brand,246,100,Negative
+557,2026-03-06,YouTube,Zomato,I received my order today,299,86,Neutral
+558,2026-03-07,Twitter,Netflix,My subscription renews next week,101,34,Neutral
+559,2026-03-02,YouTube,Amazon,Product quality is disappointing,66,97,Negative
+560,2026-04-27,Facebook,Netflix,Delivery was delayed and support was useless,308,48,Negative
+561,2026-03-03,Instagram,Flipkart,I checked the app update,334,54,Neutral
+562,2026-04-23,Facebook,BankApp,Great discounts and quick response,254,7,Positive
+563,2026-04-16,Instagram,Netflix,The app keeps crashing again and again,48,97,Negative
+564,2026-03-01,YouTube,Swiggy,Very happy with the quality,130,14,Positive
+565,2026-03-18,Twitter,Zomato,The app keeps crashing again and again,313,70,Negative
+566,2026-03-17,Facebook,Swiggy,Very happy with the quality,477,40,Positive
+567,2026-04-19,Instagram,Amazon,Food was fresh and delivered on time,200,38,Positive
+568,2026-03-17,Twitter,Swiggy,I checked the app update,384,24,Neutral
+569,2026-03-20,YouTube,Swiggy,Excellent customer support experience,346,42,Positive
+570,2026-03-04,YouTube,Netflix,The product is available in black color,78,25,Neutral
+571,2026-03-26,Facebook,Zomato,Delivery was delayed and support was useless,90,98,Negative
+572,2026-04-22,YouTube,Amazon,The package has been shipped,18,42,Neutral
+573,2026-03-20,Instagram,BankApp,I checked the app update,203,88,Neutral
+574,2026-03-09,Facebook,BankApp,The food was cold and late,234,15,Negative
+575,2026-02-28,Twitter,Swiggy,Food was fresh and delivered on time,462,13,Positive
+576,2026-03-30,Twitter,BankApp,The app is very smooth and easy to use,90,60,Positive
+577,2026-04-14,Twitter,Swiggy,The product is available in black color,132,40,Neutral
+578,2026-04-14,Twitter,Flipkart,The product is available in black color,61,18,Neutral
+579,2026-04-19,YouTube,Flipkart,Excellent customer support experience,381,41,Positive
+580,2026-04-24,Facebook,Swiggy,I love this product so much,445,13,Positive
+581,2026-03-03,Twitter,Netflix,The product is available in black color,446,48,Neutral
+582,2026-04-09,Twitter,Netflix,I placed an order yesterday,291,45,Neutral
+583,2026-03-24,YouTube,BankApp,I checked the app update,76,70,Neutral
+584,2026-03-14,Twitter,Netflix,Great discounts and quick response,137,22,Positive
+585,2026-03-15,Instagram,Flipkart,The item is listed on the website,72,83,Neutral
+586,2026-04-11,Facebook,Netflix,Customer care called me today,212,52,Neutral
+587,2026-04-12,YouTube,Swiggy,Payment failed but money was deducted,44,63,Negative
+588,2026-03-06,Twitter,BankApp,Food was fresh and delivered on time,292,19,Positive
+589,2026-04-01,Facebook,BankApp,The app keeps crashing again and again,471,35,Negative
+590,2026-03-27,Twitter,Flipkart,Highly satisfied with the service,96,66,Positive
+591,2026-03-23,YouTube,Flipkart,The new update is fantastic,468,94,Positive
+592,2026-04-10,Facebook,Swiggy,The item is listed on the website,367,17,Neutral
+593,2026-04-21,Instagram,Swiggy,Payment failed but money was deducted,42,48,Negative
+594,2026-03-15,Facebook,Zomato,The app is very smooth and easy to use,355,13,Positive
+595,2026-04-22,YouTube,Swiggy,I hate this new update,197,45,Negative
+596,2026-03-24,YouTube,Zomato,Highly satisfied with the service,247,26,Positive
+597,2026-03-26,YouTube,Netflix,Worst delivery experience ever,233,81,Negative
+598,2026-04-11,Facebook,Flipkart,Great discounts and quick response,46,30,Positive
+599,2026-04-25,Twitter,Flipkart,The app is very smooth and easy to use,53,69,Positive
+600,2026-03-31,Instagram,Zomato,Product quality is disappointing,144,87,Negative
+601,2026-03-04,Instagram,Netflix,Payment failed but money was deducted,315,68,Negative
+602,2026-03-14,Twitter,Netflix,Very poor customer service,439,85,Negative
+603,2026-03-07,Facebook,Swiggy,I received my order today,412,80,Neutral
+604,2026-04-02,Twitter,Flipkart,Best shopping experience ever,347,36,Positive
+605,2026-04-16,Instagram,Netflix,Customer care called me today,134,16,Neutral
+606,2026-04-16,Facebook,Netflix,Amazing service and fast delivery,199,18,Positive
+607,2026-03-22,YouTube,Zomato,Excellent customer support experience,9,2,Positive
+608,2026-04-16,Instagram,Netflix,The package has been shipped,483,46,Neutral
+609,2026-04-08,Instagram,Swiggy,Customer care called me today,204,45,Neutral
+610,2026-03-29,Facebook,Flipkart,My subscription renews next week,358,12,Neutral
+611,2026-04-05,Facebook,Swiggy,Very bad service and no response,456,48,Negative
+612,2026-04-16,Instagram,BankApp,The app has a new interface,13,21,Neutral
+613,2026-03-08,Instagram,BankApp,The app keeps crashing again and again,235,38,Negative
+614,2026-03-12,Facebook,Amazon,Amazing service and fast delivery,229,4,Positive
+615,2026-04-16,YouTube,Netflix,I received my order today,1,31,Neutral
+616,2026-03-05,Facebook,Flipkart,The new update is fantastic,407,20,Positive
+617,2026-04-05,Instagram,BankApp,I love this product so much,184,80,Positive
+618,2026-04-24,YouTube,Flipkart,My subscription renews next week,401,17,Neutral
+619,2026-03-25,Twitter,Flipkart,The app has a new interface,224,93,Neutral
+620,2026-03-09,Facebook,BankApp,Great discounts and quick response,135,96,Positive
+621,2026-03-04,YouTube,Netflix,I checked the app update,373,52,Neutral
+622,2026-03-24,Twitter,Netflix,Payment failed but money was deducted,48,61,Negative
+623,2026-04-17,Facebook,BankApp,I love this product so much,421,77,Positive
+624,2026-03-10,Instagram,Zomato,I love this product so much,219,32,Positive
+625,2026-04-26,Instagram,Zomato,Excellent customer support experience,347,18,Positive
+626,2026-04-25,Twitter,Flipkart,Very poor customer service,158,8,Negative
+627,2026-03-31,Twitter,Zomato,The food was cold and late,366,59,Negative
+628,2026-03-12,YouTube,Swiggy,Worst delivery experience ever,212,81,Negative
+629,2026-03-27,YouTube,Netflix,Worst delivery experience ever,17,2,Negative
+630,2026-03-07,Facebook,Amazon,Excellent customer support experience,379,7,Positive
+631,2026-03-20,YouTube,Swiggy,Best shopping experience ever,39,47,Positive
+632,2026-03-20,Facebook,Amazon,Very bad service and no response,121,2,Negative
+633,2026-04-22,Facebook,Amazon,The new update is fantastic,143,68,Positive
+634,2026-04-19,Facebook,Amazon,The item is listed on the website,122,49,Neutral
+635,2026-04-27,Facebook,Amazon,Highly satisfied with the service,474,30,Positive
+636,2026-04-09,YouTube,BankApp,The food was cold and late,139,2,Negative
+637,2026-03-13,Facebook,Zomato,I hate this new update,188,62,Negative
+638,2026-04-01,Twitter,Zomato,Very happy with the quality,207,70,Positive
+639,2026-03-10,YouTube,Swiggy,I received my order today,293,51,Neutral
+640,2026-04-25,Instagram,Flipkart,Product quality is disappointing,3,28,Negative
+641,2026-03-25,Twitter,BankApp,Excellent customer support experience,234,83,Positive
+642,2026-03-27,YouTube,BankApp,Very bad service and no response,177,21,Negative
+643,2026-03-27,Facebook,Netflix,Food was fresh and delivered on time,62,66,Positive
+644,2026-02-27,Twitter,Flipkart,Highly satisfied with the service,104,60,Positive
+645,2026-04-27,Instagram,Zomato,The food was cold and late,398,16,Negative
+646,2026-04-12,YouTube,Amazon,Highly satisfied with the service,361,28,Positive
+647,2026-03-12,Instagram,Flipkart,The product is available in black color,114,47,Neutral
+648,2026-03-25,Facebook,Netflix,Worst delivery experience ever,448,12,Negative
+649,2026-04-02,Instagram,Swiggy,My subscription renews next week,326,94,Neutral
+650,2026-03-08,Instagram,Swiggy,The app keeps crashing again and again,66,47,Negative
+651,2026-04-25,YouTube,Flipkart,The app is very smooth and easy to use,229,55,Positive
+652,2026-03-14,Facebook,Netflix,Terrible experience with this brand,152,94,Negative
+653,2026-04-02,Facebook,Zomato,Worst delivery experience ever,386,74,Negative
+654,2026-04-11,Instagram,BankApp,Excellent customer support experience,35,33,Positive
+655,2026-04-05,YouTube,Zomato,Terrible experience with this brand,96,34,Negative
+656,2026-04-26,Facebook,Zomato,The app is very smooth and easy to use,409,29,Positive
+657,2026-04-05,Twitter,Zomato,Payment failed but money was deducted,30,58,Negative
+658,2026-04-23,Facebook,Swiggy,Amazing service and fast delivery,479,61,Positive
+659,2026-03-10,Instagram,Flipkart,Great discounts and quick response,269,74,Positive
+660,2026-04-03,YouTube,Flipkart,The app is very smooth and easy to use,319,66,Positive
+661,2026-03-05,Instagram,BankApp,Highly satisfied with the service,150,100,Positive
+662,2026-04-27,Instagram,Flipkart,The app is very smooth and easy to use,263,79,Positive
+663,2026-03-08,Twitter,BankApp,The app has a new interface,71,51,Neutral
+664,2026-04-19,Twitter,Flipkart,I placed an order yesterday,460,47,Neutral
+665,2026-03-01,YouTube,Swiggy,Customer care called me today,364,58,Neutral
+666,2026-03-10,Instagram,Swiggy,The item is listed on the website,0,23,Neutral
+667,2026-04-01,Instagram,Swiggy,Payment failed but money was deducted,150,62,Negative
+668,2026-03-13,Instagram,Zomato,Delivery is scheduled for tomorrow,299,79,Neutral
+669,2026-04-05,YouTube,Netflix,Delivery was delayed and support was useless,318,89,Negative
+670,2026-04-14,Instagram,Zomato,I love this product so much,165,19,Positive
+671,2026-03-24,YouTube,Swiggy,I checked the app update,320,77,Neutral
+672,2026-03-02,Facebook,Flipkart,Food was fresh and delivered on time,97,65,Positive
+673,2026-04-02,Facebook,Netflix,Best shopping experience ever,226,89,Positive
+674,2026-04-20,Facebook,Swiggy,Best shopping experience ever,434,29,Positive
+675,2026-03-04,YouTube,Netflix,Product quality is disappointing,462,43,Negative
+676,2026-03-29,YouTube,BankApp,I checked the app update,168,31,Neutral
+677,2026-03-10,Facebook,Swiggy,Highly satisfied with the service,203,63,Positive
+678,2026-03-06,Instagram,Flipkart,Excellent customer support experience,326,85,Positive
+679,2026-03-13,Instagram,BankApp,Very happy with the quality,82,75,Positive
+680,2026-03-05,YouTube,Zomato,Customer care called me today,235,83,Neutral
+681,2026-03-29,Twitter,Netflix,The new update is fantastic,63,90,Positive
+682,2026-03-12,Twitter,BankApp,The item is listed on the website,149,40,Neutral
+683,2026-03-18,Facebook,Flipkart,I love this product so much,327,49,Positive
+684,2026-04-11,Facebook,Swiggy,The product is available in black color,368,99,Neutral
+685,2026-03-07,Instagram,Flipkart,I love this product so much,375,86,Positive
+686,2026-04-24,Twitter,Amazon,Excellent customer support experience,403,84,Positive
+687,2026-04-24,Facebook,Swiggy,Best shopping experience ever,225,36,Positive
+688,2026-03-03,Instagram,Amazon,The package has been shipped,121,56,Neutral
+689,2026-03-07,Instagram,Zomato,Worst delivery experience ever,406,47,Negative
+690,2026-03-26,Facebook,Swiggy,Very poor customer service,393,98,Negative
+691,2026-04-05,Facebook,Zomato,The package has been shipped,169,78,Neutral
+692,2026-03-19,Instagram,Amazon,The app keeps crashing again and again,385,63,Negative
+693,2026-04-25,Facebook,Swiggy,The package has been shipped,187,53,Neutral
+694,2026-04-02,Facebook,Amazon,I love this product so much,108,21,Positive
+695,2026-04-23,YouTube,Swiggy,Delivery was delayed and support was useless,424,11,Negative
+696,2026-04-09,YouTube,Netflix,The app is very smooth and easy to use,34,65,Positive
+697,2026-03-28,Twitter,Flipkart,The item is listed on the website,380,34,Neutral
+698,2026-04-04,Facebook,Zomato,Delivery is scheduled for tomorrow,300,0,Neutral
+699,2026-03-20,YouTube,Flipkart,Customer care called me today,119,91,Neutral
+700,2026-04-20,Instagram,Amazon,The product is available in black color,313,88,Neutral
+701,2026-04-11,Twitter,Swiggy,Very poor customer service,111,94,Negative
+702,2026-04-07,YouTube,Swiggy,Very poor customer service,314,48,Negative
+703,2026-03-21,Twitter,Flipkart,Delivery was delayed and support was useless,408,70,Negative
+704,2026-04-18,YouTube,Amazon,Very bad service and no response,486,17,Negative
+705,2026-04-10,Facebook,Netflix,Product quality is disappointing,456,2,Negative
+706,2026-04-08,YouTube,Netflix,I received my order today,10,60,Neutral
+707,2026-04-07,YouTube,Zomato,The app keeps crashing again and again,102,79,Negative
+708,2026-04-27,Instagram,BankApp,The food was cold and late,249,50,Negative
+709,2026-04-21,Twitter,Netflix,Amazing service and fast delivery,360,36,Positive
+710,2026-03-24,Facebook,Amazon,Great discounts and quick response,321,89,Positive
+711,2026-04-26,Instagram,Amazon,The app has a new interface,444,17,Neutral
+712,2026-04-05,Instagram,Netflix,Terrible experience with this brand,474,79,Negative
+713,2026-03-17,Twitter,Amazon,The item is listed on the website,172,48,Neutral
+714,2026-03-06,Twitter,Netflix,I love this product so much,155,33,Positive
+715,2026-04-26,Instagram,Netflix,My subscription renews next week,216,89,Neutral
+716,2026-03-03,Twitter,BankApp,Product quality is disappointing,379,9,Negative
+717,2026-03-05,Facebook,Zomato,I hate this new update,163,80,Negative
+718,2026-04-20,Twitter,Netflix,Very bad service and no response,402,75,Negative
+719,2026-03-05,Instagram,Amazon,Payment failed but money was deducted,421,16,Negative
+720,2026-04-10,Facebook,Amazon,Very happy with the quality,85,19,Positive
+721,2026-04-01,Twitter,Flipkart,Product quality is disappointing,346,69,Negative
+722,2026-04-15,Twitter,Flipkart,Terrible experience with this brand,26,45,Negative
+723,2026-04-26,Instagram,Netflix,The item is listed on the website,495,36,Neutral
+724,2026-03-27,Instagram,Netflix,Delivery is scheduled for tomorrow,45,38,Neutral
+725,2026-04-07,Twitter,Netflix,The app is very smooth and easy to use,170,96,Positive
+726,2026-02-28,YouTube,Amazon,The item is listed on the website,238,48,Neutral
+727,2026-04-17,Twitter,Zomato,Excellent customer support experience,447,18,Positive
+728,2026-03-15,Instagram,Flipkart,Delivery was delayed and support was useless,324,64,Negative
+729,2026-03-02,Instagram,Netflix,The app has a new interface,354,66,Neutral
+730,2026-04-16,YouTube,Flipkart,Excellent customer support experience,418,95,Positive
+731,2026-04-26,Facebook,Zomato,Worst delivery experience ever,241,8,Negative
+732,2026-03-10,YouTube,Flipkart,The item is listed on the website,340,72,Neutral
+733,2026-02-28,Facebook,Flipkart,I love this product so much,449,95,Positive
+734,2026-04-08,Twitter,Swiggy,Best shopping experience ever,71,89,Positive
+735,2026-04-11,Instagram,Netflix,The app is very smooth and easy to use,401,31,Positive
+736,2026-03-09,YouTube,BankApp,Excellent customer support experience,369,88,Positive
+737,2026-04-16,Twitter,Zomato,Very happy with the quality,221,60,Positive
+738,2026-03-14,Instagram,BankApp,Very happy with the quality,176,98,Positive
+739,2026-04-19,Twitter,Swiggy,I love this product so much,196,62,Positive
+740,2026-03-27,Twitter,BankApp,My subscription renews next week,244,91,Neutral
+741,2026-03-13,Instagram,Swiggy,I received my order today,477,73,Neutral
+742,2026-03-03,YouTube,Netflix,Highly satisfied with the service,157,82,Positive
+743,2026-04-27,Twitter,Netflix,Very bad service and no response,282,33,Negative
+744,2026-03-30,Twitter,Zomato,The product is available in black color,30,75,Neutral
+745,2026-04-16,Instagram,BankApp,The app keeps crashing again and again,130,21,Negative
+746,2026-03-19,Instagram,Amazon,Terrible experience with this brand,134,23,Negative
+747,2026-04-24,YouTube,Zomato,Delivery is scheduled for tomorrow,173,43,Neutral
+748,2026-03-06,YouTube,Flipkart,Very happy with the quality,184,39,Positive
+749,2026-03-05,Twitter,Netflix,The app keeps crashing again and again,317,80,Negative
+750,2026-03-06,Facebook,Netflix,Payment failed but money was deducted,439,25,Negative
+751,2026-03-16,Twitter,Swiggy,Great discounts and quick response,328,66,Positive
+752,2026-03-19,YouTube,Swiggy,Amazing service and fast delivery,456,25,Positive
+753,2026-03-27,Instagram,Zomato,The food was cold and late,168,54,Negative
+754,2026-03-18,Twitter,Zomato,The app is very smooth and easy to use,33,95,Positive
+755,2026-03-01,Instagram,BankApp,Amazing service and fast delivery,29,7,Positive
+756,2026-04-11,YouTube,Flipkart,Very bad service and no response,468,15,Negative
+757,2026-03-23,Instagram,Netflix,The app is very smooth and easy to use,255,85,Positive
+758,2026-03-30,Twitter,Amazon,Delivery is scheduled for tomorrow,383,29,Neutral
+759,2026-04-14,Instagram,Zomato,The app keeps crashing again and again,498,60,Negative
+760,2026-03-31,Facebook,Swiggy,I hate this new update,413,52,Negative
+761,2026-03-14,Facebook,Netflix,Great discounts and quick response,191,55,Positive
+762,2026-04-04,YouTube,Netflix,The app has a new interface,206,23,Neutral
+763,2026-04-21,Instagram,BankApp,The item is listed on the website,231,21,Neutral
+764,2026-03-28,YouTube,Flipkart,Highly satisfied with the service,452,64,Positive
+765,2026-03-27,Facebook,Netflix,Highly satisfied with the service,325,27,Positive
+766,2026-03-03,YouTube,Amazon,I love this product so much,20,81,Positive
+767,2026-03-16,Instagram,BankApp,Amazing service and fast delivery,119,51,Positive
+768,2026-03-27,Instagram,Amazon,Product quality is disappointing,479,74,Negative
+769,2026-02-27,Facebook,Netflix,The item is listed on the website,99,16,Neutral
+770,2026-03-09,Facebook,Zomato,My subscription renews next week,324,60,Neutral
+771,2026-04-22,YouTube,Netflix,The app is very smooth and easy to use,467,25,Positive
+772,2026-02-28,Instagram,Zomato,Product quality is disappointing,310,89,Negative
+773,2026-03-27,Twitter,Amazon,The item is listed on the website,486,0,Neutral
+774,2026-04-16,YouTube,Netflix,Excellent customer support experience,274,83,Positive
+775,2026-04-20,Facebook,Swiggy,I love this product so much,196,7,Positive
+776,2026-04-21,Twitter,Flipkart,The new update is fantastic,476,16,Positive
+777,2026-04-28,Facebook,Netflix,I placed an order yesterday,217,50,Neutral
+778,2026-04-18,Facebook,Zomato,The app keeps crashing again and again,258,37,Negative
+779,2026-04-10,Instagram,Netflix,Worst delivery experience ever,330,22,Negative
+780,2026-04-20,Twitter,Netflix,Highly satisfied with the service,1,18,Positive
+781,2026-04-11,Facebook,Flipkart,The product is available in black color,437,99,Neutral
+782,2026-03-19,Twitter,Flipkart,Customer care called me today,297,98,Neutral
+783,2026-03-09,Twitter,BankApp,Worst delivery experience ever,262,48,Negative
+784,2026-03-10,Facebook,Swiggy,Great discounts and quick response,7,11,Positive
+785,2026-03-14,Instagram,Amazon,I received my order today,296,64,Neutral
+786,2026-03-18,Instagram,Amazon,I hate this new update,47,73,Negative
+787,2026-03-24,YouTube,Amazon,The new update is fantastic,53,53,Positive
+788,2026-04-08,YouTube,Zomato,My subscription renews next week,236,46,Neutral
+789,2026-03-20,Twitter,Swiggy,Food was fresh and delivered on time,293,71,Positive
+790,2026-03-12,Facebook,Flipkart,The new update is fantastic,189,17,Positive
+791,2026-03-04,Instagram,Flipkart,I hate this new update,163,19,Negative
+792,2026-03-30,Facebook,Amazon,The new update is fantastic,216,59,Positive
+793,2026-04-14,Facebook,BankApp,Terrible experience with this brand,478,24,Negative
+794,2026-03-07,Twitter,Swiggy,Highly satisfied with the service,24,27,Positive
+795,2026-03-23,Twitter,Swiggy,Amazing service and fast delivery,383,40,Positive
+796,2026-04-25,YouTube,Flipkart,I received my order today,202,38,Neutral
+797,2026-03-09,YouTube,BankApp,The food was cold and late,171,19,Negative
+798,2026-04-27,YouTube,BankApp,Product quality is disappointing,373,82,Negative
+799,2026-04-13,Facebook,Swiggy,Amazing service and fast delivery,276,68,Positive
+800,2026-03-14,Twitter,Zomato,Highly satisfied with the service,137,71,Positive
+801,2026-03-01,Instagram,Amazon,The product is available in black color,450,26,Neutral
+802,2026-04-28,Facebook,Amazon,Excellent customer support experience,420,39,Positive
+803,2026-04-05,Facebook,Flipkart,Product quality is disappointing,46,17,Negative
+804,2026-04-07,Facebook,Netflix,Product quality is disappointing,364,76,Negative
+805,2026-03-28,Facebook,Netflix,Best shopping experience ever,138,71,Positive
+806,2026-03-10,YouTube,BankApp,My subscription renews next week,186,78,Neutral
+807,2026-03-04,Facebook,Amazon,Very happy with the quality,436,16,Positive
+808,2026-03-01,Twitter,Amazon,The product is available in black color,358,56,Neutral
+809,2026-04-27,Facebook,BankApp,The new update is fantastic,12,81,Positive
+810,2026-04-09,YouTube,Amazon,Customer care called me today,26,72,Neutral
+811,2026-04-08,Instagram,Netflix,I hate this new update,380,8,Negative
+812,2026-03-16,Twitter,Netflix,Amazing service and fast delivery,445,45,Positive
+813,2026-03-11,Facebook,Zomato,Customer care called me today,467,57,Neutral
+814,2026-04-08,Facebook,Zomato,I hate this new update,484,33,Negative
+815,2026-04-07,Instagram,BankApp,I love this product so much,269,70,Positive
+816,2026-03-09,YouTube,BankApp,Delivery is scheduled for tomorrow,157,43,Neutral
+817,2026-04-11,Facebook,Amazon,The new update is fantastic,278,46,Positive
+818,2026-03-26,Twitter,BankApp,Best shopping experience ever,306,50,Positive
+819,2026-04-20,Facebook,Zomato,Customer care called me today,18,20,Neutral
+820,2026-04-01,Twitter,Flipkart,Delivery is scheduled for tomorrow,192,7,Neutral
+821,2026-03-07,YouTube,Amazon,Food was fresh and delivered on time,164,24,Positive
+822,2026-03-02,Twitter,Netflix,Highly satisfied with the service,260,13,Positive
+823,2026-04-14,YouTube,Netflix,My subscription renews next week,125,79,Neutral
+824,2026-04-25,Instagram,Netflix,Highly satisfied with the service,310,90,Positive
+825,2026-03-16,YouTube,Zomato,The food was cold and late,146,89,Negative
+826,2026-04-10,Instagram,Amazon,Excellent customer support experience,418,68,Positive
+827,2026-03-06,Facebook,Zomato,Customer care called me today,319,75,Neutral
+828,2026-04-01,Twitter,Swiggy,The product is available in black color,88,32,Neutral
+829,2026-04-22,Instagram,BankApp,I checked the app update,171,36,Neutral
+830,2026-04-01,Facebook,Amazon,Excellent customer support experience,412,79,Positive
+831,2026-04-24,YouTube,Netflix,Worst delivery experience ever,368,55,Negative
+832,2026-04-13,Twitter,Zomato,Worst delivery experience ever,405,1,Negative
+833,2026-04-16,Instagram,Swiggy,Very happy with the quality,82,19,Positive
+834,2026-03-07,YouTube,Flipkart,Very bad service and no response,293,93,Negative
+835,2026-04-14,Facebook,Flipkart,The package has been shipped,304,40,Neutral
+836,2026-03-12,Facebook,BankApp,Amazing service and fast delivery,110,72,Positive
+837,2026-04-21,YouTube,BankApp,Excellent customer support experience,366,25,Positive
+838,2026-04-07,YouTube,Zomato,Terrible experience with this brand,99,37,Negative
+839,2026-04-05,YouTube,BankApp,I checked the app update,67,64,Neutral
+840,2026-04-09,Twitter,Flipkart,Great discounts and quick response,233,29,Positive
+841,2026-03-17,YouTube,Amazon,Great discounts and quick response,432,16,Positive
+842,2026-03-23,Facebook,BankApp,Food was fresh and delivered on time,163,43,Positive
+843,2026-04-09,Instagram,Flipkart,The app is very smooth and easy to use,461,84,Positive
+844,2026-04-27,Facebook,Amazon,The app keeps crashing again and again,461,51,Negative
+845,2026-04-11,Instagram,BankApp,The package has been shipped,205,54,Neutral
+846,2026-04-13,Twitter,Amazon,I hate this new update,135,19,Negative
+847,2026-04-10,Twitter,Zomato,Terrible experience with this brand,256,13,Negative
+848,2026-03-14,Facebook,Netflix,Very bad service and no response,383,29,Negative
+849,2026-03-02,Twitter,Netflix,Delivery is scheduled for tomorrow,432,41,Neutral
+850,2026-04-26,YouTube,Netflix,Very poor customer service,77,99,Negative
+851,2026-03-19,Facebook,Flipkart,I hate this new update,300,51,Negative
+852,2026-03-26,Facebook,Flipkart,My subscription renews next week,41,12,Neutral
+853,2026-04-21,Facebook,BankApp,I placed an order yesterday,121,16,Neutral
+854,2026-04-25,Twitter,Zomato,My subscription renews next week,30,28,Neutral
+855,2026-04-02,Facebook,Amazon,I love this product so much,468,18,Positive
+856,2026-04-02,Twitter,Amazon,Best shopping experience ever,140,70,Positive
+857,2026-04-19,Facebook,Swiggy,Best shopping experience ever,57,36,Positive
+858,2026-04-16,Twitter,Swiggy,Highly satisfied with the service,317,94,Positive
+859,2026-04-13,YouTube,Flipkart,The app is very smooth and easy to use,496,37,Positive
+860,2026-04-10,Instagram,Flipkart,Highly satisfied with the service,345,86,Positive
+861,2026-03-12,YouTube,BankApp,I love this product so much,213,24,Positive
+862,2026-03-16,YouTube,Zomato,Excellent customer support experience,1,30,Positive
+863,2026-03-01,Facebook,Zomato,I love this product so much,427,64,Positive
+864,2026-03-11,YouTube,Netflix,I checked the app update,375,5,Neutral
+865,2026-03-19,Instagram,Zomato,Excellent customer support experience,433,71,Positive
+866,2026-03-14,Facebook,Flipkart,Highly satisfied with the service,229,7,Positive
+867,2026-03-24,Instagram,Flipkart,The item is listed on the website,377,44,Neutral
+868,2026-03-06,Facebook,Amazon,I placed an order yesterday,18,47,Neutral
+869,2026-03-21,Twitter,Flipkart,The food was cold and late,89,13,Negative
+870,2026-04-21,YouTube,Amazon,Very bad service and no response,313,68,Negative
+871,2026-03-25,Instagram,BankApp,The item is listed on the website,458,96,Neutral
+872,2026-04-17,Facebook,Amazon,Terrible experience with this brand,364,88,Negative
+873,2026-03-19,YouTube,BankApp,Customer care called me today,156,78,Neutral
+874,2026-04-17,YouTube,Netflix,My subscription renews next week,169,65,Neutral
+875,2026-03-12,Facebook,Amazon,Product quality is disappointing,146,78,Negative
+876,2026-03-25,YouTube,Amazon,Very bad service and no response,275,0,Negative
+877,2026-04-01,Twitter,Netflix,Very happy with the quality,454,7,Positive
+878,2026-03-12,YouTube,Netflix,Very bad service and no response,51,95,Negative
+879,2026-03-27,Facebook,Netflix,Amazing service and fast delivery,344,36,Positive
+880,2026-03-19,YouTube,BankApp,Product quality is disappointing,498,35,Negative
+881,2026-03-13,Twitter,BankApp,The item is listed on the website,443,51,Neutral
+882,2026-04-14,Instagram,BankApp,I received my order today,196,64,Neutral
+883,2026-03-01,Facebook,Amazon,I hate this new update,266,89,Negative
+884,2026-04-04,YouTube,Netflix,The item is listed on the website,95,67,Neutral
+885,2026-03-17,Facebook,Netflix,Highly satisfied with the service,382,41,Positive
+886,2026-03-29,Twitter,Flipkart,Excellent customer support experience,459,95,Positive
+887,2026-03-15,Facebook,Flipkart,I placed an order yesterday,105,56,Neutral
+888,2026-03-31,Twitter,Swiggy,I checked the app update,67,0,Neutral
+889,2026-03-30,Instagram,Amazon,Best shopping experience ever,97,76,Positive
+890,2026-04-21,YouTube,Flipkart,Very poor customer service,417,88,Negative
+891,2026-03-27,Instagram,Amazon,Product quality is disappointing,403,11,Negative
+892,2026-04-08,YouTube,Amazon,I love this product so much,148,21,Positive
+893,2026-04-02,Facebook,BankApp,I received my order today,381,75,Neutral
+894,2026-04-06,Instagram,Netflix,I checked the app update,233,31,Neutral
+895,2026-03-13,Instagram,BankApp,Customer care called me today,365,16,Neutral
+896,2026-03-29,Twitter,Swiggy,The food was cold and late,296,44,Negative
+897,2026-04-26,YouTube,Netflix,Delivery was delayed and support was useless,315,78,Negative
+898,2026-03-14,Facebook,BankApp,Amazing service and fast delivery,180,27,Positive
+899,2026-03-04,Twitter,Flipkart,Highly satisfied with the service,433,64,Positive
+900,2026-03-04,YouTube,Netflix,Product quality is disappointing,270,46,Negative
+901,2026-04-25,Instagram,BankApp,The food was cold and late,192,38,Negative
+902,2026-03-02,Twitter,Netflix,Very poor customer service,24,96,Negative
+903,2026-04-20,YouTube,Swiggy,The product is available in black color,215,22,Neutral
+904,2026-04-21,Twitter,Flipkart,My subscription renews next week,383,55,Neutral
+905,2026-03-19,YouTube,Swiggy,I received my order today,272,10,Neutral
+906,2026-04-20,Twitter,Swiggy,I placed an order yesterday,268,82,Neutral
+907,2026-04-28,Facebook,Netflix,The product is available in black color,347,39,Neutral
+908,2026-03-28,Facebook,Amazon,Worst delivery experience ever,320,53,Negative
+909,2026-03-16,Instagram,Netflix,My subscription renews next week,439,19,Neutral
+910,2026-03-16,YouTube,Netflix,Very bad service and no response,111,21,Negative
+911,2026-03-16,Twitter,Flipkart,Excellent customer support experience,323,69,Positive
+912,2026-04-24,Facebook,BankApp,The product is available in black color,375,39,Neutral
+913,2026-03-21,Twitter,Swiggy,I love this product so much,485,55,Positive
+914,2026-03-09,YouTube,Swiggy,Product quality is disappointing,416,44,Negative
+915,2026-03-09,Twitter,Flipkart,I love this product so much,338,1,Positive
+916,2026-04-26,Instagram,Zomato,The new update is fantastic,461,11,Positive
+917,2026-04-03,YouTube,Flipkart,Worst delivery experience ever,12,46,Negative
+918,2026-04-18,Twitter,Flipkart,The item is listed on the website,267,91,Neutral
+919,2026-03-26,Instagram,Amazon,The new update is fantastic,209,90,Positive
+920,2026-03-17,Instagram,Netflix,Amazing service and fast delivery,396,60,Positive
+921,2026-04-05,YouTube,Flipkart,Product quality is disappointing,434,59,Negative
+922,2026-03-30,Instagram,Zomato,Worst delivery experience ever,23,82,Negative
+923,2026-03-30,Twitter,Zomato,I love this product so much,136,74,Positive
+924,2026-03-12,Twitter,Netflix,Highly satisfied with the service,237,27,Positive
+925,2026-03-13,YouTube,Zomato,Payment failed but money was deducted,147,83,Negative
+926,2026-03-07,YouTube,Swiggy,Great discounts and quick response,209,20,Positive
+927,2026-03-24,Facebook,BankApp,Best shopping experience ever,28,79,Positive
+928,2026-04-17,YouTube,Flipkart,The app has a new interface,311,22,Neutral
+929,2026-03-04,Twitter,Zomato,Worst delivery experience ever,175,37,Negative
+930,2026-03-15,Instagram,Netflix,I received my order today,469,96,Neutral
+931,2026-04-09,Twitter,BankApp,Amazing service and fast delivery,133,13,Positive
+932,2026-04-26,Instagram,Zomato,Payment failed but money was deducted,369,56,Negative
+933,2026-03-16,Twitter,Amazon,The app is very smooth and easy to use,290,30,Positive
+934,2026-02-27,Twitter,Netflix,The package has been shipped,462,25,Neutral
+935,2026-03-03,YouTube,Flipkart,The app has a new interface,453,5,Neutral
+936,2026-04-03,Twitter,Amazon,Very poor customer service,38,0,Negative
+937,2026-03-12,Twitter,Amazon,Customer care called me today,154,95,Neutral
+938,2026-03-18,Twitter,Amazon,My subscription renews next week,98,32,Neutral
+939,2026-02-28,Facebook,Flipkart,Highly satisfied with the service,442,81,Positive
+940,2026-04-08,Twitter,Netflix,Very poor customer service,261,53,Negative
+941,2026-04-25,Twitter,Zomato,Payment failed but money was deducted,153,8,Negative
+942,2026-03-16,Facebook,Zomato,Very bad service and no response,327,39,Negative
+943,2026-03-29,Twitter,Amazon,I placed an order yesterday,418,14,Neutral
+944,2026-03-04,Instagram,Amazon,The product is available in black color,160,20,Neutral
+945,2026-03-05,Facebook,Swiggy,I received my order today,99,24,Neutral
+946,2026-03-04,Twitter,Zomato,Highly satisfied with the service,122,25,Positive
+947,2026-04-13,YouTube,Zomato,The app keeps crashing again and again,91,7,Negative
+948,2026-03-12,Facebook,BankApp,I hate this new update,245,95,Negative
+949,2026-04-04,Instagram,Zomato,Amazing service and fast delivery,187,16,Positive
+950,2026-03-13,YouTube,Amazon,Worst delivery experience ever,152,13,Negative
+951,2026-03-02,Facebook,Amazon,Terrible experience with this brand,157,63,Negative
+952,2026-04-09,YouTube,Netflix,Product quality is disappointing,361,25,Negative
+953,2026-04-24,Instagram,BankApp,My subscription renews next week,482,53,Neutral
+954,2026-03-21,Instagram,Flipkart,The package has been shipped,55,89,Neutral
+955,2026-04-17,Twitter,BankApp,Amazing service and fast delivery,274,43,Positive
+956,2026-04-26,Instagram,Flipkart,Terrible experience with this brand,370,45,Negative
+957,2026-03-11,Twitter,Zomato,Amazing service and fast delivery,125,77,Positive
+958,2026-04-12,Twitter,Amazon,The item is listed on the website,23,25,Neutral
+959,2026-03-19,Instagram,BankApp,Very happy with the quality,87,9,Positive
+960,2026-03-29,Facebook,Flipkart,Best shopping experience ever,325,87,Positive
+961,2026-04-27,Instagram,BankApp,Worst delivery experience ever,359,5,Negative
+962,2026-04-25,Twitter,BankApp,Excellent customer support experience,136,35,Positive
+963,2026-04-28,Facebook,Swiggy,The app keeps crashing again and again,69,26,Negative
+964,2026-04-16,Twitter,Flipkart,My subscription renews next week,86,69,Neutral
+965,2026-04-12,Instagram,BankApp,Great discounts and quick response,308,96,Positive
+966,2026-04-18,Twitter,Swiggy,I received my order today,462,75,Neutral
+967,2026-03-15,Facebook,Netflix,Worst delivery experience ever,400,76,Negative
+968,2026-03-28,Twitter,Flipkart,Amazing service and fast delivery,27,98,Positive
+969,2026-04-04,YouTube,Netflix,Very bad service and no response,35,26,Negative
+970,2026-03-21,Twitter,Swiggy,The item is listed on the website,130,42,Neutral
+971,2026-03-23,Twitter,Zomato,Worst delivery experience ever,141,29,Negative
+972,2026-04-28,Twitter,Flipkart,Amazing service and fast delivery,273,64,Positive
+973,2026-03-23,YouTube,Netflix,The package has been shipped,97,18,Neutral
+974,2026-03-11,Instagram,BankApp,Excellent customer support experience,249,86,Positive
+975,2026-04-07,Instagram,Amazon,The app has a new interface,264,86,Neutral
+976,2026-03-30,Instagram,BankApp,The product is available in black color,310,36,Neutral
+977,2026-03-14,Instagram,BankApp,The item is listed on the website,228,66,Neutral
+978,2026-04-06,Facebook,Flipkart,I received my order today,369,3,Neutral
+979,2026-03-20,YouTube,Swiggy,Best shopping experience ever,109,47,Positive
+980,2026-04-07,YouTube,Amazon,I placed an order yesterday,66,67,Neutral
+981,2026-04-09,YouTube,BankApp,Worst delivery experience ever,58,46,Negative
+982,2026-04-24,Instagram,Amazon,I hate this new update,477,17,Negative
+983,2026-03-23,Instagram,Amazon,Amazing service and fast delivery,41,79,Positive
+984,2026-04-24,Instagram,Amazon,Great discounts and quick response,70,81,Positive
+985,2026-04-01,YouTube,Netflix,Best shopping experience ever,273,100,Positive
+986,2026-03-26,YouTube,Flipkart,Delivery was delayed and support was useless,420,53,Negative
+987,2026-03-20,Twitter,Amazon,Best shopping experience ever,447,33,Positive
+988,2026-03-21,Instagram,Swiggy,Excellent customer support experience,171,21,Positive
+989,2026-04-16,Instagram,Swiggy,Very happy with the quality,444,78,Positive
+990,2026-03-25,Twitter,Zomato,The package has been shipped,358,36,Neutral
+991,2026-03-12,YouTube,Flipkart,The app has a new interface,412,22,Neutral
+992,2026-04-09,Facebook,Zomato,My subscription renews next week,404,14,Neutral
+993,2026-03-11,Twitter,BankApp,Great discounts and quick response,289,76,Positive
+994,2026-04-28,Facebook,Netflix,The new update is fantastic,494,51,Positive
+995,2026-04-03,Twitter,Flipkart,Worst delivery experience ever,386,60,Negative
+996,2026-04-08,Facebook,BankApp,The item is listed on the website,98,44,Neutral
+997,2026-04-08,YouTube,Zomato,The app is very smooth and easy to use,87,54,Positive
+998,2026-04-11,Twitter,Swiggy,I checked the app update,41,44,Neutral
+999,2026-04-25,YouTube,Zomato,Food was fresh and delivered on time,34,46,Positive
+1000,2026-03-24,Instagram,Flipkart,Terrible experience with this brand,57,92,Negative
+1001,2026-03-19,Instagram,Zomato,Amazing service and fast delivery,126,39,Positive
+1002,2026-03-10,YouTube,BankApp,The app is very smooth and easy to use,123,20,Positive
+1003,2026-04-17,Instagram,Amazon,I hate this new update,420,13,Negative
+1004,2026-04-07,Instagram,Swiggy,Excellent customer support experience,253,12,Positive
+1005,2026-04-23,Twitter,Netflix,Terrible experience with this brand,47,38,Negative
+1006,2026-03-16,Facebook,Swiggy,I received my order today,284,23,Neutral
+1007,2026-02-27,Facebook,Swiggy,Delivery is scheduled for tomorrow,120,91,Neutral
+1008,2026-04-05,Twitter,Zomato,My subscription renews next week,338,75,Neutral
+1009,2026-03-12,Instagram,Netflix,My subscription renews next week,195,59,Neutral
+1010,2026-03-14,YouTube,Netflix,I hate this new update,197,8,Negative
+1011,2026-03-04,Twitter,Netflix,Terrible experience with this brand,416,26,Negative
+1012,2026-03-21,YouTube,Netflix,I placed an order yesterday,419,61,Neutral
+1013,2026-03-14,Instagram,BankApp,The app keeps crashing again and again,255,50,Negative
+1014,2026-04-04,Instagram,Netflix,The food was cold and late,500,28,Negative
+1015,2026-03-17,Facebook,BankApp,Best shopping experience ever,215,46,Positive
+1016,2026-03-10,YouTube,Amazon,Very bad service and no response,95,59,Negative
+1017,2026-04-16,Instagram,Zomato,Excellent customer support experience,280,11,Positive
+1018,2026-04-07,Twitter,BankApp,Food was fresh and delivered on time,131,25,Positive
+1019,2026-03-09,YouTube,Amazon,The package has been shipped,362,40,Neutral
+1020,2026-04-02,Instagram,Flipkart,Very bad service and no response,486,59,Negative
+1021,2026-03-21,Twitter,BankApp,The product is available in black color,102,35,Neutral
+1022,2026-02-28,YouTube,Swiggy,The product is available in black color,341,2,Neutral
+1023,2026-03-29,Instagram,Zomato,I checked the app update,302,78,Neutral
+1024,2026-03-07,Twitter,Amazon,Great discounts and quick response,203,57,Positive
+1025,2026-03-17,Instagram,Swiggy,Excellent customer support experience,40,14,Positive
+1026,2026-04-10,Twitter,Netflix,Worst delivery experience ever,426,53,Negative
+1027,2026-03-14,Twitter,Swiggy,Product quality is disappointing,221,87,Negative
+1028,2026-03-15,YouTube,Zomato,Best shopping experience ever,242,61,Positive
+1029,2026-03-16,Instagram,Zomato,The app is very smooth and easy to use,269,25,Positive
+1030,2026-04-06,Instagram,Amazon,The app has a new interface,325,71,Neutral
+1031,2026-03-08,YouTube,Zomato,Great discounts and quick response,102,18,Positive
+1032,2026-04-10,Facebook,BankApp,I hate this new update,179,7,Negative
+1033,2026-04-21,Twitter,Flipkart,The app has a new interface,446,54,Neutral
+1034,2026-04-26,Instagram,Amazon,Food was fresh and delivered on time,171,45,Positive
+1035,2026-03-19,Instagram,Amazon,Very poor customer service,261,78,Negative
+1036,2026-04-17,Instagram,Zomato,Highly satisfied with the service,425,7,Positive
+1037,2026-03-16,Instagram,Swiggy,I checked the app update,280,69,Neutral
+1038,2026-04-18,YouTube,Flipkart,The app keeps crashing again and again,4,35,Negative
+1039,2026-03-07,Instagram,Flipkart,Customer care called me today,478,62,Neutral
+1040,2026-03-26,Instagram,Swiggy,Worst delivery experience ever,435,49,Negative
+1041,2026-03-31,Instagram,Zomato,The item is listed on the website,27,56,Neutral
+1042,2026-03-13,Twitter,Amazon,Worst delivery experience ever,185,27,Negative
+1043,2026-04-17,Twitter,Flipkart,Great discounts and quick response,311,53,Positive
+1044,2026-03-08,Twitter,BankApp,My subscription renews next week,41,6,Neutral
+1045,2026-04-16,YouTube,Flipkart,Very bad service and no response,45,25,Negative
+1046,2026-04-28,YouTube,Flipkart,I love this product so much,499,76,Positive
+1047,2026-04-02,Twitter,Zomato,Very happy with the quality,108,57,Positive
+1048,2026-03-04,YouTube,Netflix,Very bad service and no response,281,83,Negative
+1049,2026-03-30,Facebook,Amazon,Product quality is disappointing,128,27,Negative
+1050,2026-03-19,Twitter,BankApp,Terrible experience with this brand,364,44,Negative
+1051,2026-04-26,YouTube,BankApp,The new update is fantastic,376,63,Positive
+1052,2026-04-11,Facebook,Flipkart,Highly satisfied with the service,198,30,Positive
+1053,2026-04-13,Instagram,Amazon,Terrible experience with this brand,242,2,Negative
+1054,2026-04-15,Facebook,Netflix,Product quality is disappointing,429,15,Negative
+1055,2026-04-28,YouTube,Netflix,The app has a new interface,310,31,Neutral
+1056,2026-03-16,YouTube,Flipkart,I hate this new update,71,55,Negative
+1057,2026-03-15,Twitter,BankApp,I received my order today,386,11,Neutral
+1058,2026-03-08,Instagram,Swiggy,The food was cold and late,87,39,Negative
+1059,2026-03-08,Instagram,Flipkart,Delivery is scheduled for tomorrow,48,39,Neutral
+1060,2026-03-01,Twitter,Netflix,The item is listed on the website,81,54,Neutral
+1061,2026-03-04,Twitter,Flipkart,I hate this new update,355,74,Negative
+1062,2026-04-04,YouTube,Netflix,My subscription renews next week,176,36,Neutral
+1063,2026-03-18,YouTube,Swiggy,I love this product so much,44,11,Positive
+1064,2026-03-27,YouTube,Netflix,Customer care called me today,49,8,Neutral
+1065,2026-04-02,Facebook,Flipkart,Highly satisfied with the service,25,94,Positive
+1066,2026-04-02,Facebook,Amazon,Amazing service and fast delivery,67,66,Positive
+1067,2026-03-15,Facebook,Swiggy,Food was fresh and delivered on time,488,44,Positive
+1068,2026-04-25,Facebook,Netflix,The product is available in black color,226,82,Neutral
+1069,2026-04-13,Twitter,Amazon,Excellent customer support experience,258,84,Positive
+1070,2026-03-24,Instagram,BankApp,Very happy with the quality,390,14,Positive
+1071,2026-03-20,Facebook,Netflix,Great discounts and quick response,312,86,Positive
+1072,2026-04-23,YouTube,Amazon,Great discounts and quick response,428,29,Positive
+1073,2026-03-01,Twitter,Amazon,Delivery is scheduled for tomorrow,378,60,Neutral
+1074,2026-03-07,YouTube,Zomato,Product quality is disappointing,135,83,Negative
+1075,2026-04-24,Facebook,Zomato,I received my order today,23,52,Neutral
+1076,2026-04-10,YouTube,Swiggy,The app is very smooth and easy to use,365,21,Positive
+1077,2026-03-29,Instagram,BankApp,The item is listed on the website,245,20,Neutral
+1078,2026-04-07,Twitter,BankApp,The app is very smooth and easy to use,90,38,Positive
+1079,2026-04-05,Twitter,BankApp,Worst delivery experience ever,235,13,Negative
+1080,2026-04-23,Instagram,Amazon,The app has a new interface,491,41,Neutral
+1081,2026-03-30,YouTube,Netflix,The app is very smooth and easy to use,413,78,Positive
+1082,2026-03-09,YouTube,Netflix,I checked the app update,376,90,Neutral
+1083,2026-03-27,Twitter,Zomato,Payment failed but money was deducted,9,28,Negative
+1084,2026-03-14,YouTube,Netflix,The app keeps crashing again and again,137,57,Negative
+1085,2026-04-17,Instagram,Flipkart,Delivery was delayed and support was useless,388,15,Negative
+1086,2026-03-12,Twitter,Amazon,I placed an order yesterday,346,83,Neutral
+1087,2026-04-17,Facebook,Swiggy,Food was fresh and delivered on time,270,93,Positive
+1088,2026-04-23,Instagram,Flipkart,Customer care called me today,214,27,Neutral
+1089,2026-04-07,Instagram,Swiggy,I placed an order yesterday,348,73,Neutral
+1090,2026-03-16,YouTube,Netflix,Very happy with the quality,474,3,Positive
+1091,2026-03-13,Facebook,Flipkart,I placed an order yesterday,279,38,Neutral
+1092,2026-03-04,Facebook,BankApp,Very poor customer service,244,7,Negative
+1093,2026-03-29,YouTube,Amazon,Worst delivery experience ever,35,0,Negative
+1094,2026-04-10,YouTube,Swiggy,I checked the app update,256,29,Neutral
+1095,2026-03-24,YouTube,BankApp,Customer care called me today,52,36,Neutral
+1096,2026-04-24,Twitter,BankApp,Customer care called me today,245,44,Neutral
+1097,2026-04-13,Instagram,BankApp,Food was fresh and delivered on time,362,79,Positive
+1098,2026-04-07,Facebook,BankApp,The item is listed on the website,375,60,Neutral
+1099,2026-04-22,Instagram,Flipkart,The food was cold and late,400,59,Negative
+1100,2026-03-05,YouTube,Netflix,I checked the app update,355,50,Neutral
+1101,2026-03-03,Twitter,Zomato,I received my order today,344,46,Neutral
+1102,2026-03-27,Instagram,Swiggy,Very bad service and no response,150,25,Negative
+1103,2026-02-28,Facebook,BankApp,Excellent customer support experience,24,79,Positive
+1104,2026-04-20,Instagram,Flipkart,My subscription renews next week,347,17,Neutral
+1105,2026-02-27,YouTube,Swiggy,The package has been shipped,455,76,Neutral
+1106,2026-04-01,Facebook,Flipkart,The product is available in black color,163,16,Neutral
+1107,2026-04-28,Facebook,Netflix,Delivery was delayed and support was useless,316,83,Negative
+1108,2026-03-24,YouTube,Zomato,Customer care called me today,57,0,Neutral
+1109,2026-03-10,Twitter,Swiggy,The new update is fantastic,415,86,Positive
+1110,2026-04-13,YouTube,Flipkart,Terrible experience with this brand,24,13,Negative
+1111,2026-04-06,Facebook,Swiggy,Very bad service and no response,206,52,Negative
+1112,2026-03-23,YouTube,BankApp,I hate this new update,400,23,Negative
+1113,2026-03-15,Twitter,Flipkart,Payment failed but money was deducted,95,30,Negative
+1114,2026-04-11,Twitter,Zomato,I hate this new update,246,8,Negative
+1115,2026-03-22,Twitter,Flipkart,The food was cold and late,397,61,Negative
+1116,2026-03-30,YouTube,Zomato,Delivery is scheduled for tomorrow,331,84,Neutral
+1117,2026-04-26,YouTube,Flipkart,Delivery was delayed and support was useless,314,14,Negative
+1118,2026-03-22,Instagram,BankApp,The app keeps crashing again and again,449,67,Negative
+1119,2026-04-07,Instagram,Flipkart,Very poor customer service,401,66,Negative
+1120,2026-03-11,Facebook,Amazon,The food was cold and late,66,3,Negative
+1121,2026-04-01,Instagram,Zomato,The app is very smooth and easy to use,188,43,Positive
+1122,2026-04-16,Instagram,Amazon,Amazing service and fast delivery,255,43,Positive
+1123,2026-04-28,Instagram,Zomato,Very bad service and no response,272,30,Negative
+1124,2026-03-20,Facebook,Flipkart,Terrible experience with this brand,164,19,Negative
+1125,2026-03-29,Instagram,Amazon,Food was fresh and delivered on time,192,13,Positive
+1126,2026-04-11,YouTube,Netflix,Customer care called me today,231,14,Neutral
+1127,2026-04-19,Facebook,Netflix,The package has been shipped,161,71,Neutral
+1128,2026-03-29,Instagram,BankApp,Delivery was delayed and support was useless,466,57,Negative
+1129,2026-03-28,Instagram,Swiggy,My subscription renews next week,44,83,Neutral
+1130,2026-03-05,Facebook,Zomato,The app is very smooth and easy to use,321,74,Positive
+1131,2026-04-18,Instagram,Swiggy,Amazing service and fast delivery,162,27,Positive
+1132,2026-03-08,Instagram,Amazon,My subscription renews next week,485,100,Neutral
+1133,2026-04-04,Instagram,BankApp,The app is very smooth and easy to use,194,99,Positive
+1134,2026-04-13,Twitter,Amazon,Product quality is disappointing,91,81,Negative
+1135,2026-04-09,Facebook,Netflix,The app has a new interface,82,32,Neutral
+1136,2026-04-25,Facebook,BankApp,The new update is fantastic,95,69,Positive
+1137,2026-04-15,Facebook,Flipkart,Food was fresh and delivered on time,487,62,Positive
+1138,2026-03-29,Instagram,Flipkart,I placed an order yesterday,268,90,Neutral
+1139,2026-04-01,Facebook,Zomato,Amazing service and fast delivery,188,94,Positive
+1140,2026-03-25,Facebook,Amazon,The food was cold and late,378,11,Negative
+1141,2026-04-12,Facebook,Zomato,Payment failed but money was deducted,424,49,Negative
+1142,2026-03-02,Instagram,BankApp,Highly satisfied with the service,128,68,Positive
+1143,2026-04-16,Twitter,Zomato,Great discounts and quick response,384,51,Positive
+1144,2026-04-19,YouTube,Amazon,The product is available in black color,41,100,Neutral
+1145,2026-04-07,YouTube,Amazon,Delivery was delayed and support was useless,128,85,Negative
+1146,2026-04-17,Instagram,Netflix,Payment failed but money was deducted,203,26,Negative
+1147,2026-03-07,Facebook,Swiggy,The app has a new interface,357,64,Neutral
+1148,2026-03-14,YouTube,Netflix,The app has a new interface,90,88,Neutral
+1149,2026-04-06,Twitter,Zomato,Great discounts and quick response,40,46,Positive
+1150,2026-04-03,YouTube,Netflix,Excellent customer support experience,443,40,Positive
+1151,2026-02-28,Facebook,BankApp,The app keeps crashing again and again,132,12,Negative
+1152,2026-04-08,Twitter,Amazon,Terrible experience with this brand,298,55,Negative
+1153,2026-03-12,Twitter,Swiggy,Delivery was delayed and support was useless,327,52,Negative
+1154,2026-03-26,Instagram,Netflix,Terrible experience with this brand,106,13,Negative
+1155,2026-04-18,Facebook,Netflix,I hate this new update,15,49,Negative
+1156,2026-03-23,Twitter,Flipkart,The app keeps crashing again and again,58,72,Negative
+1157,2026-02-27,YouTube,Swiggy,Terrible experience with this brand,290,2,Negative
+1158,2026-03-21,Twitter,Zomato,I checked the app update,284,30,Neutral
+1159,2026-03-08,Instagram,Zomato,Highly satisfied with the service,259,25,Positive
+1160,2026-04-04,Instagram,Netflix,Delivery is scheduled for tomorrow,219,56,Neutral
+1161,2026-03-05,Facebook,Netflix,The package has been shipped,472,67,Neutral
+1162,2026-03-27,YouTube,Netflix,My subscription renews next week,303,5,Neutral
+1163,2026-04-27,Twitter,Amazon,My subscription renews next week,446,59,Neutral
+1164,2026-03-05,YouTube,BankApp,Worst delivery experience ever,458,5,Negative
+1165,2026-04-01,Twitter,Amazon,Amazing service and fast delivery,92,30,Positive
+1166,2026-03-14,Twitter,Swiggy,Amazing service and fast delivery,346,19,Positive
+1167,2026-03-06,Facebook,Amazon,Payment failed but money was deducted,222,89,Negative
+1168,2026-03-19,Instagram,BankApp,Great discounts and quick response,425,28,Positive
+1169,2026-04-19,Twitter,Swiggy,My subscription renews next week,468,51,Neutral
+1170,2026-04-16,Twitter,Amazon,Best shopping experience ever,276,40,Positive
+1171,2026-02-27,Twitter,Swiggy,Delivery was delayed and support was useless,62,51,Negative
+1172,2026-04-04,Twitter,Zomato,The app is very smooth and easy to use,160,13,Positive
+1173,2026-03-27,YouTube,BankApp,The package has been shipped,162,73,Neutral
+1174,2026-03-30,Instagram,Swiggy,Customer care called me today,260,12,Neutral
+1175,2026-02-28,Twitter,Netflix,Highly satisfied with the service,247,40,Positive
+1176,2026-03-14,YouTube,Swiggy,I received my order today,485,90,Neutral
+1177,2026-04-21,Instagram,BankApp,The app has a new interface,418,97,Neutral
+1178,2026-03-11,Twitter,BankApp,Terrible experience with this brand,317,67,Negative
+1179,2026-03-20,Twitter,Swiggy,Highly satisfied with the service,373,2,Positive
+1180,2026-04-14,YouTube,Zomato,The food was cold and late,444,29,Negative
+1181,2026-04-28,YouTube,Flipkart,Product quality is disappointing,412,67,Negative
+1182,2026-04-12,Twitter,Flipkart,The food was cold and late,0,12,Negative
+1183,2026-04-07,Facebook,Zomato,Great discounts and quick response,4,0,Positive
+1184,2026-03-27,Facebook,Netflix,Very happy with the quality,95,53,Positive
+1185,2026-04-20,Instagram,Netflix,Very poor customer service,102,48,Negative
+1186,2026-04-06,Instagram,Swiggy,Customer care called me today,485,36,Neutral
+1187,2026-03-19,Instagram,Zomato,Very bad service and no response,172,44,Negative
+1188,2026-03-19,Facebook,Zomato,I placed an order yesterday,458,10,Neutral
+1189,2026-03-04,Instagram,Amazon,The app is very smooth and easy to use,462,77,Positive
+1190,2026-04-28,Facebook,Netflix,The item is listed on the website,434,10,Neutral
+1191,2026-03-13,YouTube,Swiggy,Payment failed but money was deducted,394,49,Negative
+1192,2026-04-01,YouTube,BankApp,The item is listed on the website,294,16,Neutral
+1193,2026-03-02,YouTube,BankApp,Very bad service and no response,473,35,Negative
+1194,2026-03-18,Instagram,BankApp,The package has been shipped,190,3,Neutral
+1195,2026-03-18,Instagram,Amazon,Best shopping experience ever,124,63,Positive
+1196,2026-03-24,YouTube,Flipkart,My subscription renews next week,290,99,Neutral
+1197,2026-04-17,YouTube,BankApp,The food was cold and late,104,37,Negative
+1198,2026-03-18,YouTube,Flipkart,Very poor customer service,370,0,Negative
+1199,2026-03-17,Twitter,Netflix,The product is available in black color,276,20,Neutral
+1200,2026-03-10,Facebook,Amazon,The new update is fantastic,280,63,Positive

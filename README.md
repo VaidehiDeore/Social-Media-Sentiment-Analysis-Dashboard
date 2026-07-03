@@ -181,6 +181,21 @@ pip install -r requirements.txt
 python main.py
 ```
 
+### Train With TweetClaw Exports
+
+Convert a reviewed TweetClaw CSV, JSON, JSONL, or NDJSON export into the
+project's training schema, then run the normal pipeline:
+
+```
+python tweetclaw_to_comments_csv.py exports/tweetclaw.json --brand DemoBrand
+python main.py
+```
+
+The converter writes `data/raw/social_media_comments.csv` with the existing
+`comment_id,date,platform,brand,comment,likes,shares,sentiment` columns. Rows
+without text or a usable sentiment label are skipped unless you intentionally
+set `--default-sentiment Neutral`.
+
 ### Test Prediction
 
 ```
